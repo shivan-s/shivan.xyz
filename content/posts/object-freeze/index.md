@@ -107,13 +107,13 @@ if (!result.success) {
 And here is our for the return type, a beautiful discriminated union.
 
 ```ts
-Readonly<{
+(Readonly<{
 	success: false;
 	message: 'It failed for this reason :(';
-}> |
-	Readonly<{
+}>) |
+	(Readonly<{
 		success: true;
-	}>;
+	}>);
 ```
 
 `success` can now be narrowed _successfully_, so we get `result.message`.

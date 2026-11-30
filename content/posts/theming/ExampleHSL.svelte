@@ -44,9 +44,10 @@
 			</span>
 		</form>
 		<output for={formId}>
-			<code style:--h="{hueStr}deg" style:--s={saturationStr} style:--l={lightnessStr}
-				>hsl({hueStr}deg {saturationStr} {lightnessStr})</code
-			>
+			<code style:--h="{hueStr}deg" style:--s={saturationStr} style:--l={lightnessStr}>
+				hsl({hueStr}deg {saturationStr}
+				{lightnessStr})
+			</code>
 		</output>
 	</div>
 </ExampleWrapper>

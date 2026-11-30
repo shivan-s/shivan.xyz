@@ -14,12 +14,12 @@
 <ExampleWrapper>
 	<div>
 		<form id={formId}>
-			<label
-				>Colours
+			<label>
+				Colours
 				<input type="range" bind:value={numColours} {...RANGE} />
 			</label>
-			<label
-				>Shades
+			<label>
+				Shades
 				<input type="range" bind:value={numShades} {...RANGE} />
 			</label>
 		</form>

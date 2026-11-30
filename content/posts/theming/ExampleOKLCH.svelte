@@ -44,9 +44,11 @@
 			</span>
 		</form>
 		<output for={formId}>
-			<code style:--l={L_Str} style:--c={chromaStr} style:--h="{hueStr}deg"
-				>oklch({L_Str} {chromaStr} {hueStr}deg)</code
-			>
+			<code style:--l={L_Str} style:--c={chromaStr} style:--h="{hueStr}deg">
+				oklch({L_Str}
+				{chromaStr}
+				{hueStr}deg)
+			</code>
 		</output>
 	</div>
 </ExampleWrapper>

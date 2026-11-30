@@ -57,8 +57,10 @@
 				<cite
 					class:padding-right={padding === 'padding-right'}
 					class:padding-inline-end={padding === 'padding-inline-end'}
-					title="Iago in 'Othello' by William Shapespeare (Act I, Scene I)">Iago</cite
+					title="Iago in 'Othello' by William Shapespeare (Act I, Scene I)"
 				>
+					Iago
+				</cite>
 				<blockquote>
 					But I will wear my heart upon my sleeve<br />
 					For daws to peck at: I am not what I am.

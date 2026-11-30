@@ -69,7 +69,7 @@
 		"mdsvex": "^1.0.1",
 		"playwright": "^1.64.1",
 		"prettier": "^3.9.10",
-		"prettier-plugin-sort-json": "^4.2.0",
+		"prettier-plugin-sort-json": "^4.3.0",
 		"prettier-plugin-svelte": "^4.1.1",
 		"reveal.js": "^6.0.2",
 		"storybook": "^10.6.8",

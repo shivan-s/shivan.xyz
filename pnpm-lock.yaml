@@ -196,31 +196,31 @@ importers:
         version: 3.2.2(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))(typescript@6.0.3)(vite@8.3.8)
       '@inlang/paraglide-js-svelte':
         specifier: ^1.0.5
-        version: 1.0.5(@inlang/paraglide-js@3.2.2(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))(typescript@6.0.3)(vite@8.3.8))(svelte@5.58.0(@typescript-eslint/types@8.73.0))
+        version: 1.0.5(@inlang/paraglide-js@3.2.2(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))(typescript@6.0.3)(vite@8.3.8))(svelte@5.58.0(@typescript-eslint/types@8.74.0))
       '@lucide/svelte':
         specifier: ^1.77.0
-        version: 1.77.0(svelte@5.58.0(@typescript-eslint/types@8.73.0))
+        version: 1.77.0(svelte@5.58.0(@typescript-eslint/types@8.74.0))
       '@mdsvex/plugin-anchors':
         specifier: ^0.1.1
-        version: 0.1.1(mdsvex@1.0.1(svelte@5.58.0(@typescript-eslint/types@8.73.0))(vite@8.3.8))
+        version: 0.1.1(mdsvex@1.0.1(svelte@5.58.0(@typescript-eslint/types@8.74.0))(vite@8.3.8))
       '@mdsvex/plugin-code-blocks':
         specifier: ^0.1.1
-        version: 0.1.1(mdsvex@1.0.1(svelte@5.58.0(@typescript-eslint/types@8.73.0))(vite@8.3.8))(svelte@5.58.0(@typescript-eslint/types@8.73.0))
+        version: 0.1.1(mdsvex@1.0.1(svelte@5.58.0(@typescript-eslint/types@8.74.0))(vite@8.3.8))(svelte@5.58.0(@typescript-eslint/types@8.74.0))
       '@mdsvex/plugin-external-links':
         specifier: ^0.1.1
-        version: 0.1.1(mdsvex@1.0.1(svelte@5.58.0(@typescript-eslint/types@8.73.0))(vite@8.3.8))
+        version: 0.1.1(mdsvex@1.0.1(svelte@5.58.0(@typescript-eslint/types@8.74.0))(vite@8.3.8))
       '@mdsvex/plugin-link-check':
         specifier: ^0.1.1
-        version: 0.1.1(mdsvex@1.0.1(svelte@5.58.0(@typescript-eslint/types@8.73.0))(vite@8.3.8))
+        version: 0.1.1(mdsvex@1.0.1(svelte@5.58.0(@typescript-eslint/types@8.74.0))(vite@8.3.8))
       '@mdsvex/plugin-page-data':
-        specifier: ^0.1.1
-        version: 0.1.1(mdsvex@1.0.1(svelte@5.58.0(@typescript-eslint/types@8.73.0))(vite@8.3.8))
+        specifier: ^0.1.2
+        version: 0.1.2(mdsvex@1.0.1(svelte@5.58.0(@typescript-eslint/types@8.74.0))(vite@8.3.8))
       '@mdsvex/plugin-toc':
-        specifier: ^0.1.1
-        version: 0.1.1(mdsvex@1.0.1(svelte@5.58.0(@typescript-eslint/types@8.73.0))(vite@8.3.8))(svelte@5.58.0(@typescript-eslint/types@8.73.0))
+        specifier: ^0.1.2
+        version: 0.1.2(mdsvex@1.0.1(svelte@5.58.0(@typescript-eslint/types@8.74.0))(vite@8.3.8))(svelte@5.58.0(@typescript-eslint/types@8.74.0))
       '@mdsvex/prettier-plugin':
-        specifier: ^0.1.1
-        version: 0.1.1(prettier@3.10.1)
+        specifier: ^0.1.2
+        version: 0.1.2(prettier@3.10.1)
       '@playwright/test':
         specifier: ^1.63.0
         version: 1.64.1
@@ -229,34 +229,34 @@ importers:
         version: 0.20.14(@resvg/resvg-js@2.6.2)(@undecaf/zbar-wasm@0.11.0)(@xmldom/xmldom@0.9.12)(file-type@20.4.1(supports-color@10.2.2))(image-size@2.0.4)(jimp@1.6.0)(jose@6.0.13)
       '@storybook/addon-svelte-csf':
         specifier: ^5.1.6
-        version: 5.1.6(@storybook/svelte@10.6.8(storybook@10.6.8(prettier@3.10.1)(react@19.2.3))(svelte@5.58.0(@typescript-eslint/types@8.73.0)))(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.58.0(@typescript-eslint/types@8.73.0))(vite@8.3.8))(storybook@10.6.8(prettier@3.10.1)(react@19.2.3))(svelte@5.58.0(@typescript-eslint/types@8.73.0))(vite@8.3.8)
+        version: 5.1.6(@storybook/svelte@10.6.9(storybook@10.6.9(prettier@3.10.1)(react@19.2.3))(svelte@5.58.0(@typescript-eslint/types@8.74.0)))(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.58.0(@typescript-eslint/types@8.74.0))(vite@8.3.8))(storybook@10.6.9(prettier@3.10.1)(react@19.2.3))(svelte@5.58.0(@typescript-eslint/types@8.74.0))(vite@8.3.8)
       '@storybook/sveltekit':
-        specifier: ^10.6.8
-        version: 10.6.8(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.58.0(@typescript-eslint/types@8.73.0))(vite@8.3.8))(storybook@10.6.8(prettier@3.10.1)(react@19.2.3))(svelte@5.58.0(@typescript-eslint/types@8.73.0))(vite@8.3.8)
+        specifier: ^10.6.9
+        version: 10.6.9(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.58.0(@typescript-eslint/types@8.74.0))(vite@8.3.8))(storybook@10.6.9(prettier@3.10.1)(react@19.2.3))(svelte@5.58.0(@typescript-eslint/types@8.74.0))(vite@8.3.8)
       '@sveltejs/adapter-auto':
         specifier: ^8.0.0
-        version: 8.0.1(@sveltejs/kit@3.4.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.58.0(@typescript-eslint/types@8.73.0))(vite@8.3.8))(svelte@5.58.0(@typescript-eslint/types@8.73.0))(typescript@6.0.3)(vite@8.3.8))
+        version: 8.0.1(@sveltejs/kit@3.4.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.58.0(@typescript-eslint/types@8.74.0))(vite@8.3.8))(svelte@5.58.0(@typescript-eslint/types@8.74.0))(typescript@6.0.3)(vite@8.3.8))
       '@sveltejs/adapter-static':
         specifier: ^4.0.0
-        version: 4.0.1(@sveltejs/kit@3.4.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.58.0(@typescript-eslint/types@8.73.0))(vite@8.3.8))(svelte@5.58.0(@typescript-eslint/types@8.73.0))(typescript@6.0.3)(vite@8.3.8))
+        version: 4.0.1(@sveltejs/kit@3.4.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.58.0(@typescript-eslint/types@8.74.0))(vite@8.3.8))(svelte@5.58.0(@typescript-eslint/types@8.74.0))(typescript@6.0.3)(vite@8.3.8))
       '@sveltejs/enhanced-img':
         specifier: ^1.0.1
-        version: 1.0.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.58.0(@typescript-eslint/types@8.73.0))(vite@8.3.8))(@types/node@26.6.6)(svelte@5.58.0(@typescript-eslint/types@8.73.0))(vite@8.3.8)
+        version: 1.0.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.58.0(@typescript-eslint/types@8.74.0))(vite@8.3.8))(@types/node@26.6.11)(svelte@5.58.0(@typescript-eslint/types@8.74.0))(vite@8.3.8)
       '@sveltejs/kit':
         specifier: ^3.4.1
-        version: 3.4.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.58.0(@typescript-eslint/types@8.73.0))(vite@8.3.8))(svelte@5.58.0(@typescript-eslint/types@8.73.0))(typescript@6.0.3)(vite@8.3.8)
+        version: 3.4.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.58.0(@typescript-eslint/types@8.74.0))(vite@8.3.8))(svelte@5.58.0(@typescript-eslint/types@8.74.0))(typescript@6.0.3)(vite@8.3.8)
       '@sveltejs/vite-devtools-svelte':
         specifier: ^0.11.1
-        version: 0.11.1(@devframes/agentic@1.4.0)(@sveltejs/kit@3.4.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.58.0(@typescript-eslint/types@8.73.0))(vite@8.3.8))(svelte@5.58.0(@typescript-eslint/types@8.73.0))(typescript@6.0.3)(vite@8.3.8))(cac@7.1.1)(srvx@1.0.8)(svelte@5.58.0(@typescript-eslint/types@8.73.0))(vite@8.3.8)
+        version: 0.11.1(@devframes/agentic@1.4.0)(@sveltejs/kit@3.4.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.58.0(@typescript-eslint/types@8.74.0))(vite@8.3.8))(svelte@5.58.0(@typescript-eslint/types@8.74.0))(typescript@6.0.3)(vite@8.3.8))(cac@7.1.1)(srvx@1.0.8)(svelte@5.58.0(@typescript-eslint/types@8.74.0))(vite@8.3.8)
       '@sveltejs/vite-plugin-svelte':
         specifier: ^7.3.2
-        version: 7.3.2(svelte@5.58.0(@typescript-eslint/types@8.73.0))(vite@8.3.8)
+        version: 7.3.2(svelte@5.58.0(@typescript-eslint/types@8.74.0))(vite@8.3.8)
       '@twinkleplop/theme-catppuccin':
         specifier: ^0.1.7
         version: 0.1.7
       '@types/node':
-        specifier: ^26.5.0
-        version: 26.6.6
+        specifier: ^26.6.11
+        version: 26.6.11
       '@vitejs/devtools':
         specifier: ^0.8.3
         version: 0.8.3(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8)(vite@8.3.8)
@@ -267,14 +267,14 @@ importers:
         specifier: ^10.15.0
         version: 10.15.0(jiti@2.7.0)(supports-color@10.2.2)
       eslint-config-prettier:
-        specifier: ^10.1.8
-        version: 10.1.8(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))
+        specifier: ^10.1.9
+        version: 10.1.9(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))
       eslint-plugin-storybook:
-        specifier: ^10.6.8
-        version: 10.6.8(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)
+        specifier: ^10.6.9
+        version: 10.6.9(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)
       eslint-plugin-svelte:
         specifier: ^3.24.1
-        version: 3.24.1(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))(svelte@5.58.0(@typescript-eslint/types@8.73.0))
+        version: 3.24.1(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))(svelte@5.58.0(@typescript-eslint/types@8.74.0))
       fuse.js:
         specifier: ^7.5.0
         version: 7.5.0
@@ -285,14 +285,14 @@ importers:
         specifier: ^9.1.7
         version: 9.1.7
       lint-staged:
-        specifier: ^17.6.2
-        version: 17.6.2
+        specifier: ^17.6.3
+        version: 17.6.3
       maplibre-gl:
         specifier: ^6.19.0
         version: 6.19.0(react@19.2.3)(use-sync-external-store@1.6.0(react@19.2.3))
       mdsvex:
         specifier: ^1.0.1
-        version: 1.0.1(svelte@5.58.0(@typescript-eslint/types@8.73.0))(vite@8.3.8)
+        version: 1.0.1(svelte@5.58.0(@typescript-eslint/types@8.74.0))(vite@8.3.8)
       playwright:
         specifier: ^1.64.1
         version: 1.65.1
@@ -304,13 +304,13 @@ importers:
         version: 4.3.0(prettier@3.10.1)
       prettier-plugin-svelte:
         specifier: ^4.2.0
-        version: 4.2.0(prettier@3.10.1)(svelte@5.58.0(@typescript-eslint/types@8.73.0))
+        version: 4.2.0(prettier@3.10.1)(svelte@5.58.0(@typescript-eslint/types@8.74.0))
       reveal.js:
         specifier: ^6.0.2
         version: 6.0.2
       storybook:
-        specifier: ^10.6.8
-        version: 10.6.8(prettier@3.10.1)(react@19.2.3)
+        specifier: ^10.6.9
+        version: 10.6.9(prettier@3.10.1)(react@19.2.3)
       stylelint:
         specifier: ^17.16.0
         version: 17.16.0(supports-color@10.2.2)(typescript@6.0.3)
@@ -319,10 +319,10 @@ importers:
         version: 40.0.0(stylelint@17.16.0(supports-color@10.2.2)(typescript@6.0.3))
       svelte:
         specifier: ^5.57.3
-        version: 5.58.0(@typescript-eslint/types@8.73.0)
+        version: 5.58.0(@typescript-eslint/types@8.74.0)
       svelte-check:
         specifier: ^4.7.8
-        version: 4.7.8(picomatch@4.0.7)(svelte@5.58.0(@typescript-eslint/types@8.73.0))(typescript@6.0.3)
+        version: 4.7.8(picomatch@4.0.7)(svelte@5.58.0(@typescript-eslint/types@8.74.0))(typescript@6.0.3)
       typescript:
         specifier: ^6.0.3
         version: 6.0.3
@@ -331,7 +331,7 @@ importers:
         version: 8.74.0(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)
       vite:
         specifier: ^8.3.5
-        version: 8.3.8(@types/node@26.6.6)(@vitejs/devtools@0.8.3)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
+        version: 8.3.8(@types/node@26.6.11)(@vitejs/devtools@0.8.3)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
       zod:
         specifier: ^4.6.7
         version: 4.6.7
@@ -1214,6 +1214,9 @@ packages:
   '@mdsvex/parse@1.0.0':
     resolution: {integrity: sha512-Sry8euoZgvG+GSFsuvI1KhZXXIePe+WQwddXcQEkd4UKBvjx5KCtOHMam9Cwd+li3URRKs4LjvauCaXwz706MA==}
 
+  '@mdsvex/parse@1.1.0':
+    resolution: {integrity: sha512-WDzylNPcaGh5rNiSlwZdkVPLFEbmSXIhzZ1t58qY984jywM/Wy60UC0EOC7znyEBjErPV/aX5aEvKGXZAK8N/A==}
+
   '@mdsvex/plugin-anchors@0.1.1':
     resolution: {integrity: sha512-uu2EnxVAnrl1aVHkHeUN5hhfx+F6KMa+zWKO25BTZpwZsbJuvlk/tejNG9EN65baOuUd7OUN5J9Iuz892uXqvg==}
     peerDependencies:
@@ -1235,19 +1238,19 @@ packages:
     peerDependencies:
       mdsvex: ^1.0.0-next.2
 
-  '@mdsvex/plugin-page-data@0.1.1':
-    resolution: {integrity: sha512-wDoJbuAKhDuQr7za6HD1eZSSDboxFVj0R0ioR+c18yxwxxTrd7t+NTHxwrQr8oLgfCRvhopjBFOKwEDoXJyRfQ==}
+  '@mdsvex/plugin-page-data@0.1.2':
+    resolution: {integrity: sha512-Xf8NtdNbE91gZLr59Ev/E7FbD89RTsBI8A8x/OnntNXTXT/uvZvrMS69qOkD9Cux9dgrcC1PA8LPgJUsR1aJWg==}
     peerDependencies:
-      mdsvex: ^1.0.0-next.2
+      mdsvex: ^1.1.0
 
-  '@mdsvex/plugin-toc@0.1.1':
-    resolution: {integrity: sha512-5T3U5HGLSnC878UOcw42LQ4DgBZpwuMInVryfRwgsTmBeS5XX/hUqinDXH7T6L7rQwMs/KuHHGl9kSkob6Ahpw==}
+  '@mdsvex/plugin-toc@0.1.2':
+    resolution: {integrity: sha512-phW4vfZ+AEQM1DCxKz4IEhXXWuTIaaVw5itVnCESb4hWJzZiRwguVYZSXqulDKpK3EP7ie4JC/1iwz6cQOWNhQ==}
     peerDependencies:
-      mdsvex: ^1.0.0-next.2
+      mdsvex: ^1.1.0
       svelte: ^5.20.0
 
-  '@mdsvex/prettier-plugin@0.1.1':
-    resolution: {integrity: sha512-36co8EYQo5+KBzTT1a8rHlbuiNsbxVtzvVs3VZcynel+OeOHqaK/25tbqO24nQoP6lKhbAcvpEsb7tL4eyzuhA==}
+  '@mdsvex/prettier-plugin@0.1.2':
+    resolution: {integrity: sha512-jhvgF+yciAmDYjnJzkRty8lv6ewM9WSg5zAqHdzLhLwOPZIn91ATKQnQntJCdS18CnBf5xLZeVASPs2dbnw+ww==}
     peerDependencies:
       prettier: ^3.0.0
 
@@ -1884,10 +1887,10 @@ packages:
       svelte: ^5.0.0
       vite: ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0
 
-  '@storybook/builder-vite@10.6.8':
-    resolution: {integrity: sha512-prL9t88RSzN3uk8Kzx5LnkqIODhRbwKa0PMryTlIEcew1J1hAiXcCNCJTDM5uhKjTO8s4OSBsCozVozdd+C2TQ==}
+  '@storybook/builder-vite@10.6.9':
+    resolution: {integrity: sha512-Zu1VgF9PCfBKaR6b5MOQngDcISsaaD/wmuDTFLTPA2Nb1N4jfgk6d0DKaApWS6QQ7HchhxREyoc4eid61B9+lA==}
     peerDependencies:
-      storybook: ^10.6.8
+      storybook: ^10.6.9
       vite: ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0
 
   '@storybook/csf@0.1.13':
@@ -1901,24 +1904,24 @@ packages:
     peerDependencies:
       react: ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
 
-  '@storybook/svelte-vite@10.6.8':
-    resolution: {integrity: sha512-YQIlzcA56ZcTbAJ30CWwJxO+7K8VN0jrmap9OzSqBI/v27LU3sBqz7y1+ILc0SyY2oaF5EjMEN3+nN7HBsmLHg==}
+  '@storybook/svelte-vite@10.6.9':
+    resolution: {integrity: sha512-GX4F1qj2kWX8/cXLz/E5IMzWfccvX7M/pVt1gAtIqvdloEzjR+1AhI9UgHIuV90ZW9hfR1b+PDD6QibJ5TWpVA==}
     peerDependencies:
       '@sveltejs/vite-plugin-svelte': ^2.0.0 || ^3.0.0 || ^4.0.0 || ^5.0.0 || ^6.0.0 || ^7.0.0
-      storybook: ^10.6.8
+      storybook: ^10.6.9
       svelte: ^5.0.0
       vite: ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0
 
-  '@storybook/svelte@10.6.8':
-    resolution: {integrity: sha512-9mmajKr+kNpegm4s3TqGs5HHfNXv2sSbysVgWUGEWSOb+KLDZ8vho6PYJTSGWlwq65Mjy0DPPhRn8DUabhr0Og==}
+  '@storybook/svelte@10.6.9':
+    resolution: {integrity: sha512-Jjmn1PYKgWFx7jnqPMtUdCIWLjDiXor/NWv20TT67eeccWtLXprQYpoceDfdGC/VJ6lFjKuwsZS2V1i+YeoFjg==}
     peerDependencies:
-      storybook: ^10.6.8
+      storybook: ^10.6.9
       svelte: ^5.0.0
 
-  '@storybook/sveltekit@10.6.8':
-    resolution: {integrity: sha512-HXLH/1J1i1Q0tuMJihxsfCwDCuy+sAjZ/Am3aaMi1Zb/8/T8ftdG1SJrIKEnW3vINTDUKvbR6zwjtZApnUUvNQ==}
+  '@storybook/sveltekit@10.6.9':
+    resolution: {integrity: sha512-S9BYYq9cUprdPcJ9xdgNjkGwvRrDNZo/FV8OTC3bUZjOveBpSRkPBXwdkjWhuen9qyXxV1NU5Pptia4gD5yJ0Q==}
     peerDependencies:
-      storybook: ^10.6.8
+      storybook: ^10.6.9
       svelte: ^5.0.0
       vite: ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0
 
@@ -2125,8 +2128,8 @@ packages:
   '@types/node@16.9.1':
     resolution: {integrity: sha512-QpLcX9ZSsq3YYUUnD3nFDY8H7wctAhQj/TFKL8Ya8v5fMm3CFXxo8zStsLAl780ltoYoo1WvKUVGBQK+1ifr7g==}
 
-  '@types/node@26.6.6':
-    resolution: {integrity: sha512-MzQj+8Kx3XI40OmUAE6Qoh58ZMNstNNMwn2nfd3qWsfe7nDNSqJNzes4njhz6AHwrSHOffSLwXU6yb474Q4aog==}
+  '@types/node@26.6.11':
+    resolution: {integrity: sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ==}
 
   '@typescript-eslint/eslint-plugin@8.74.0':
     resolution: {integrity: sha512-z3KXk1+Vm+d82ZRplOoC89ho4Rf1da5ju6sx8//92GnN532U62DGPjECXkkVqtYzIv0zoJlpO39SX2Z9tk6LVw==}
@@ -2143,31 +2146,15 @@ packages:
       eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
       typescript: '>=4.8.4 <6.1.0'
 
-  '@typescript-eslint/project-service@8.73.0':
-    resolution: {integrity: sha512-/pEf8Rc4Mjk+qJnY0uO1+Gadeal8uv50xpuic+srG2vIVatA0XxvWMUeMtFvs6OCHqftiQ7/+qH4aehG5stzIA==}
-    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
-    peerDependencies:
-      typescript: '>=4.8.4 <6.1.0'
-
   '@typescript-eslint/project-service@8.74.0':
     resolution: {integrity: sha512-z/mymuE+JlEeSFIv3Mo70EvgG1Zz74Hl0IDfExfXutARAP834bt+MppTD7mVAwmZO0GdxdOAi0jbTam749eH6g==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
     peerDependencies:
       typescript: '>=4.8.4 <6.1.0'
 
-  '@typescript-eslint/scope-manager@8.73.0':
-    resolution: {integrity: sha512-/TjD738Iq2rzj5z0ixVOi+TsvgjAzZPLPaH1yWdDBytR/HTR5gMpyYWZeCe5WTQZLwk3ho8AV7U3muoQCRtXBQ==}
-    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
-
   '@typescript-eslint/scope-manager@8.74.0':
     resolution: {integrity: sha512-kpOdpu4CpWN5U38ox3f727DwWRBtUAVhyUJtqTBYe5gf2wYoxac7PgKP14txrxN7ICVtcjlLdzjqfRgpSnDKvQ==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
-
-  '@typescript-eslint/tsconfig-utils@8.73.0':
-    resolution: {integrity: sha512-lmtCFOfYaJfpqZywGuXi4FpNtE+NQ+YLe3T0K9rtEDcW8ZuGWvfI++pj8r05sYMI8vWT2CYK4rWyedmD6Rp4og==}
-    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
-    peerDependencies:
-      typescript: '>=4.8.4 <6.1.0'
 
   '@typescript-eslint/tsconfig-utils@8.74.0':
     resolution: {integrity: sha512-p07wAuaS6BjCYgOSXKJi4YhvTnAf7fiG37e9THcpnYaQEt2QiTTYZWKwUFNgeRiywiMudazhzgddAirZ0GgHtQ==}
@@ -2182,23 +2169,9 @@ packages:
       eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
       typescript: '>=4.8.4 <6.1.0'
 
-  '@typescript-eslint/types@8.73.0':
-    resolution: {integrity: sha512-O/1ytYzflF16QDKXx4/qOXg1IuZp+n7hr9t+S0nv7N/2Tl8rJiNCshztV1gcSUvHbPtoX3+zmNbtSAyVbzxVfw==}
-    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
-
   '@typescript-eslint/types@8.74.0':
     resolution: {integrity: sha512-MpnMrJCVNpP1iVL8NiHkQZgQqIMBH5ewDGUPBh1pqQXwFtMFjsl1M03QcYPXmv6stCKEiF0PN7CGbU1ZbXFzEA==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
-
-  '@typescript-eslint/typescript-estree@8.73.0':
-    resolution: {integrity: sha512-InjlBkSdWceIwIBWSwS3ENUp+i0O02PGX3Zv2wnihWJC1WDVGvG7mTHuf8b57uAaITj94d6tRPDH+sUEtXdRQQ==}
-    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
-    peerDependencies:
-      '@typescript/native': npm:typescript@>=7.1.0-dev.20261009.1 || >=7.1.0-beta <7.1.0-dev
-      typescript: '>=4.8.4 <6.1.0'
-    peerDependenciesMeta:
-      '@typescript/native':
-        optional: true
 
   '@typescript-eslint/typescript-estree@8.74.0':
     resolution: {integrity: sha512-wL348k6l92DNG+kPP5rVpKwNBoz7a3xRZy3TPKc1uymQttd7u7gcMv3eENmcuh4CjC4mO3FTM0DYstFXMyDLuw==}
@@ -2210,23 +2183,12 @@ packages:
       '@typescript/native':
         optional: true
 
-  '@typescript-eslint/utils@8.73.0':
-    resolution: {integrity: sha512-j2SVJJvVkXdUL0WcEzo4vEH1mO1vIi8KlVukcYA2MgMZvYN2LlZR4PmsW+GTSxSW24j6Q/EP7+MOifLtg5hmsA==}
-    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
-    peerDependencies:
-      eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
-      typescript: '>=4.8.4 <6.1.0'
-
   '@typescript-eslint/utils@8.74.0':
     resolution: {integrity: sha512-IpWXPxXXomzxyTcvjhZJexgdvtTR1TooLAPpuxzaGqQ8BHll1lf4Ysp/BTE/l0U5TJ+x1j7B4bEM8pLRrvY+XA==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
     peerDependencies:
       eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
       typescript: '>=4.8.4 <6.1.0'
-
-  '@typescript-eslint/visitor-keys@8.73.0':
-    resolution: {integrity: sha512-k4lsFVpRZICbltkIEEH4hZRkwXkqDF1GHBpClKQOHQY+RkoZAAuyc1ci3I6p+CB6v3U4jaHIUshc4RzzQXZWLg==}
-    engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
 
   '@typescript-eslint/visitor-keys@8.74.0':
     resolution: {integrity: sha512-XSZmOtMUbWCBIM+2BK134FyMFxmll1mW2mPLk/PSwYQYzGIPMgJAqL929U4qXVizLv7Xq5b7r41/o7Ombuwk0g==}
@@ -2588,14 +2550,14 @@ packages:
     resolution: {integrity: sha512-TtpcNJ3XAzx3Gq8sWRzJaVajRs0uVxA2YAkdb1jm2YkPz4G6egUFAyA3n5vtEIZefPk5Wa4UXbKuS5fKkJWdgA==}
     engines: {node: '>=10'}
 
-  eslint-config-prettier@10.1.8:
-    resolution: {integrity: sha512-82GZUjRS0p/jganf6q1rEO25VSoHH0hKPCTrgillPjdI/3bgBhAE1QzHrHTizjpRvy6pGAvKjDJtk2pF9NDq8w==}
+  eslint-config-prettier@10.1.9:
+    resolution: {integrity: sha512-JnOR0K4u67CWOiSS3vaduGlLUWS32lGiyglMIV6AyvK9DBRpS+QhR2ESKaUe2eWGRsdVmrxy77yaOk2hzDa4Bg==}
     hasBin: true
     peerDependencies:
       eslint: '>=7.0.0'
 
-  eslint-plugin-storybook@10.6.8:
-    resolution: {integrity: sha512-H+v2hkMdYCDfxV/cp54PSUkLZCq/AWfzBZFFdgK3J7FVV11kxTtsnuI4sLxjMTIwVZCYjCw/GwzH4VQmKSE/Vw==}
+  eslint-plugin-storybook@10.6.9:
+    resolution: {integrity: sha512-fNWpzNOeBR3hFdb3FipjQwsq03fxq3n0zMw99bR3L/7neYmKao2ebi8PDTnO2OspD+b8T4hTzFaAER06S4iFhg==}
     peerDependencies:
       eslint: '>=8'
 
@@ -3089,8 +3051,8 @@ packages:
   lines-and-columns@1.2.4:
     resolution: {integrity: sha512-7ylylesZQ/PV29jhEDl3Ufjo6ZX7gCqJr5F7PKrqc93v7fzSymt1BpwEU8nAUXs8qzzvqhbjhK5QZg6Mt/HkBg==}
 
-  lint-staged@17.6.2:
-    resolution: {integrity: sha512-c/JaXaXmleubmKUwwp4OAcq55RV9Z3HTUNdqdqPh2srtmP9Of3bcR6o00GoWDUye+9JhMuoYkhYqAVPIOZKcsw==}
+  lint-staged@17.6.3:
+    resolution: {integrity: sha512-MuBskhLFmGK37UlEVMRS5GrMEE3lDZsnCuI9jF0zlxJ+sTSeNiTKaPcx3ewVmAHYXQmrQZapeVuC1RMpDARWsQ==}
     engines: {node: '>=22.22.1'}
     hasBin: true
 
@@ -3559,8 +3521,8 @@ packages:
     engines: {node: '>=20.16.0'}
     hasBin: true
 
-  storybook@10.6.8:
-    resolution: {integrity: sha512-evtpCo87LwamL5oMQJmtD0kaQNOBePOAbhW9WlM2zW5nItbtDHeXVBLJR4d3Wld9++XhPntaGJKE3RUw6c0VVg==}
+  storybook@10.6.9:
+    resolution: {integrity: sha512-oHrKKrDqpvIgwo8631SlHR/20pSOKStm5PQ+SxXXjSanE+xnQwu0az+n7GaBCpNKOOzrgfiA+ML+o2TcwLAQ9g==}
     hasBin: true
     peerDependencies:
       '@types/react': ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
@@ -3690,6 +3652,10 @@ packages:
 
   tinyexec@1.3.1:
     resolution: {integrity: sha512-GCvB3aoys96IuDFBMcTB46JOR6mdMtAToqwiW8JlWhsoh1mhHi/xn9ss/Dg7N555GiJyEt2qzoG/NHCwM6h1EA==}
+    engines: {node: '>=18'}
+
+  tinyexec@1.4.0:
+    resolution: {integrity: sha512-PV6lIcJQh57aFeJDwx16JNHmgFRh5xguzallrDW1qe8nAghYgr5MKz2K5k7wEyV/ygZhdnIAP8+HZSarHPBCsg==}
     engines: {node: '>=18'}
 
   tinyglobby@0.2.17:
@@ -4128,7 +4094,7 @@ snapshots:
       cac: 7.1.1
       devframe: 1.4.0(@devframes/agentic@1.4.0)(cac@7.1.1)(srvx@1.0.8)
     optionalDependencies:
-      vite: 8.3.8(@types/node@26.6.6)(@vitejs/devtools@0.8.3)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
+      vite: 8.3.8(@types/node@26.6.11)(@vitejs/devtools@0.8.3)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
 
   '@devframes/plugin-messages@1.4.0(@devframes/hub@1.4.0(@devframes/agentic@1.4.0)(crossws@0.4.17(srvx@1.0.8))(devframe@1.4.0))(devframe@1.4.0)(vite@8.3.8)':
     dependencies:
@@ -4137,7 +4103,7 @@ snapshots:
       cac: 7.1.1
       devframe: 1.4.0(@devframes/agentic@1.4.0)(cac@7.1.1)(srvx@1.0.8)
     optionalDependencies:
-      vite: 8.3.8(@types/node@26.6.6)(@vitejs/devtools@0.8.3)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
+      vite: 8.3.8(@types/node@26.6.11)(@vitejs/devtools@0.8.3)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
 
   '@devframes/plugin-terminals@1.4.0(@devframes/hub-ui@1.4.0(@devframes/hub@1.4.0(@devframes/agentic@1.4.0)(crossws@0.4.17(srvx@1.0.8))(devframe@1.4.0))(@devframes/json-render@1.4.0(@devframes/hub@1.4.0(@devframes/agentic@1.4.0)(crossws@0.4.17(srvx@1.0.8))(devframe@1.4.0))(devframe@1.4.0))(devframe@1.4.0))(@devframes/hub@1.4.0(@devframes/agentic@1.4.0)(crossws@0.4.17(srvx@1.0.8))(devframe@1.4.0))(devframe@1.4.0)(vite@8.3.8)':
     dependencies:
@@ -4146,7 +4112,7 @@ snapshots:
       devframe: 1.4.0(@devframes/agentic@1.4.0)(cac@7.1.1)(srvx@1.0.8)
       zigpty: 0.2.1
     optionalDependencies:
-      vite: 8.3.8(@types/node@26.6.6)(@vitejs/devtools@0.8.3)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
+      vite: 8.3.8(@types/node@26.6.11)(@vitejs/devtools@0.8.3)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
     transitivePeerDependencies:
       - '@devframes/hub'
       - '@devframes/hub-ui'
@@ -4163,7 +4129,7 @@ snapshots:
     optionalDependencies:
       '@devframes/hub': 1.4.0(@devframes/agentic@1.4.0)(crossws@0.4.17(srvx@1.0.8))(devframe@1.4.0)
       '@devframes/hub-ui': 1.4.0(@devframes/hub@1.4.0(@devframes/agentic@1.4.0)(crossws@0.4.17(srvx@1.0.8))(devframe@1.4.0))(@devframes/json-render@1.4.0(@devframes/hub@1.4.0(@devframes/agentic@1.4.0)(crossws@0.4.17(srvx@1.0.8))(devframe@1.4.0))(devframe@1.4.0))(devframe@1.4.0)
-      vite: 8.3.8(@types/node@26.6.6)(@vitejs/devtools@0.8.3)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
+      vite: 8.3.8(@types/node@26.6.11)(@vitejs/devtools@0.8.3)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
 
   '@emnapi/core@1.11.0':
     dependencies:
@@ -4469,10 +4435,10 @@ snapshots:
   '@img/sharp-win32-x64@0.35.5':
     optional: true
 
-  '@inlang/paraglide-js-svelte@1.0.5(@inlang/paraglide-js@3.2.2(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))(typescript@6.0.3)(vite@8.3.8))(svelte@5.58.0(@typescript-eslint/types@8.73.0))':
+  '@inlang/paraglide-js-svelte@1.0.5(@inlang/paraglide-js@3.2.2(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))(typescript@6.0.3)(vite@8.3.8))(svelte@5.58.0(@typescript-eslint/types@8.74.0))':
     dependencies:
       '@inlang/paraglide-js': 3.2.2(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))(typescript@6.0.3)(vite@8.3.8)
-      svelte: 5.58.0(@typescript-eslint/types@8.73.0)
+      svelte: 5.58.0(@typescript-eslint/types@8.74.0)
 
   '@inlang/paraglide-js@3.2.2(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))(typescript@6.0.3)(vite@8.3.8)':
     dependencies:
@@ -4488,7 +4454,7 @@ snapshots:
       valibot: 1.4.2(typescript@6.0.3)
     optionalDependencies:
       eslint: 10.15.0(jiti@2.7.0)(supports-color@10.2.2)
-      vite: 8.3.8(@types/node@26.6.6)(@vitejs/devtools@0.8.3)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
+      vite: 8.3.8(@types/node@26.6.11)(@vitejs/devtools@0.8.3)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
     transitivePeerDependencies:
       - typescript
 
@@ -4731,9 +4697,9 @@ snapshots:
       binaryen: 130.0.0
       fflate: 0.8.3
 
-  '@lucide/svelte@1.77.0(svelte@5.58.0(@typescript-eslint/types@8.73.0))':
+  '@lucide/svelte@1.77.0(svelte@5.58.0(@typescript-eslint/types@8.74.0))':
     dependencies:
-      svelte: 5.58.0(@typescript-eslint/types@8.73.0)
+      svelte: 5.58.0(@typescript-eslint/types@8.74.0)
 
   '@mapbox/jsonlint-lines-primitives@2.0.3': {}
 
@@ -4774,42 +4740,44 @@ snapshots:
 
   '@mdsvex/parse@1.0.0': {}
 
-  '@mdsvex/plugin-anchors@0.1.1(mdsvex@1.0.1(svelte@5.58.0(@typescript-eslint/types@8.73.0))(vite@8.3.8))':
-    dependencies:
-      mdsvex: 1.0.1(svelte@5.58.0(@typescript-eslint/types@8.73.0))(vite@8.3.8)
+  '@mdsvex/parse@1.1.0': {}
 
-  '@mdsvex/plugin-code-blocks@0.1.1(mdsvex@1.0.1(svelte@5.58.0(@typescript-eslint/types@8.73.0))(vite@8.3.8))(svelte@5.58.0(@typescript-eslint/types@8.73.0))':
+  '@mdsvex/plugin-anchors@0.1.1(mdsvex@1.0.1(svelte@5.58.0(@typescript-eslint/types@8.74.0))(vite@8.3.8))':
     dependencies:
-      mdsvex: 1.0.1(svelte@5.58.0(@typescript-eslint/types@8.73.0))(vite@8.3.8)
-      svelte: 5.58.0(@typescript-eslint/types@8.73.0)
+      mdsvex: 1.0.1(svelte@5.58.0(@typescript-eslint/types@8.74.0))(vite@8.3.8)
 
-  '@mdsvex/plugin-external-links@0.1.1(mdsvex@1.0.1(svelte@5.58.0(@typescript-eslint/types@8.73.0))(vite@8.3.8))':
+  '@mdsvex/plugin-code-blocks@0.1.1(mdsvex@1.0.1(svelte@5.58.0(@typescript-eslint/types@8.74.0))(vite@8.3.8))(svelte@5.58.0(@typescript-eslint/types@8.74.0))':
     dependencies:
-      mdsvex: 1.0.1(svelte@5.58.0(@typescript-eslint/types@8.73.0))(vite@8.3.8)
+      mdsvex: 1.0.1(svelte@5.58.0(@typescript-eslint/types@8.74.0))(vite@8.3.8)
+      svelte: 5.58.0(@typescript-eslint/types@8.74.0)
 
-  '@mdsvex/plugin-link-check@0.1.1(mdsvex@1.0.1(svelte@5.58.0(@typescript-eslint/types@8.73.0))(vite@8.3.8))':
+  '@mdsvex/plugin-external-links@0.1.1(mdsvex@1.0.1(svelte@5.58.0(@typescript-eslint/types@8.74.0))(vite@8.3.8))':
     dependencies:
-      mdsvex: 1.0.1(svelte@5.58.0(@typescript-eslint/types@8.73.0))(vite@8.3.8)
+      mdsvex: 1.0.1(svelte@5.58.0(@typescript-eslint/types@8.74.0))(vite@8.3.8)
 
-  '@mdsvex/plugin-page-data@0.1.1(mdsvex@1.0.1(svelte@5.58.0(@typescript-eslint/types@8.73.0))(vite@8.3.8))':
+  '@mdsvex/plugin-link-check@0.1.1(mdsvex@1.0.1(svelte@5.58.0(@typescript-eslint/types@8.74.0))(vite@8.3.8))':
     dependencies:
-      mdsvex: 1.0.1(svelte@5.58.0(@typescript-eslint/types@8.73.0))(vite@8.3.8)
+      mdsvex: 1.0.1(svelte@5.58.0(@typescript-eslint/types@8.74.0))(vite@8.3.8)
 
-  '@mdsvex/plugin-toc@0.1.1(mdsvex@1.0.1(svelte@5.58.0(@typescript-eslint/types@8.73.0))(vite@8.3.8))(svelte@5.58.0(@typescript-eslint/types@8.73.0))':
+  '@mdsvex/plugin-page-data@0.1.2(mdsvex@1.0.1(svelte@5.58.0(@typescript-eslint/types@8.74.0))(vite@8.3.8))':
     dependencies:
-      mdsvex: 1.0.1(svelte@5.58.0(@typescript-eslint/types@8.73.0))(vite@8.3.8)
-      svelte: 5.58.0(@typescript-eslint/types@8.73.0)
+      mdsvex: 1.0.1(svelte@5.58.0(@typescript-eslint/types@8.74.0))(vite@8.3.8)
 
-  '@mdsvex/prettier-plugin@0.1.1(prettier@3.10.1)':
+  '@mdsvex/plugin-toc@0.1.2(mdsvex@1.0.1(svelte@5.58.0(@typescript-eslint/types@8.74.0))(vite@8.3.8))(svelte@5.58.0(@typescript-eslint/types@8.74.0))':
     dependencies:
-      '@mdsvex/parse': 1.0.0
+      mdsvex: 1.0.1(svelte@5.58.0(@typescript-eslint/types@8.74.0))(vite@8.3.8)
+      svelte: 5.58.0(@typescript-eslint/types@8.74.0)
+
+  '@mdsvex/prettier-plugin@0.1.2(prettier@3.10.1)':
+    dependencies:
+      '@mdsvex/parse': 1.1.0
       prettier: 3.10.1
 
-  '@mdsvex/render@1.0.0(svelte@5.58.0(@typescript-eslint/types@8.73.0))':
+  '@mdsvex/render@1.0.0(svelte@5.58.0(@typescript-eslint/types@8.74.0))':
     dependencies:
       '@mdsvex/parse': 1.0.0
     optionalDependencies:
-      svelte: 5.58.0(@typescript-eslint/types@8.73.0)
+      svelte: 5.58.0(@typescript-eslint/types@8.74.0)
 
   '@modelcontextprotocol/client@2.4.0':
     dependencies:
@@ -5196,28 +5164,28 @@ snapshots:
 
   '@standard-schema/spec@1.1.0': {}
 
-  '@storybook/addon-svelte-csf@5.1.6(@storybook/svelte@10.6.8(storybook@10.6.8(prettier@3.10.1)(react@19.2.3))(svelte@5.58.0(@typescript-eslint/types@8.73.0)))(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.58.0(@typescript-eslint/types@8.73.0))(vite@8.3.8))(storybook@10.6.8(prettier@3.10.1)(react@19.2.3))(svelte@5.58.0(@typescript-eslint/types@8.73.0))(vite@8.3.8)':
+  '@storybook/addon-svelte-csf@5.1.6(@storybook/svelte@10.6.9(storybook@10.6.9(prettier@3.10.1)(react@19.2.3))(svelte@5.58.0(@typescript-eslint/types@8.74.0)))(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.58.0(@typescript-eslint/types@8.74.0))(vite@8.3.8))(storybook@10.6.9(prettier@3.10.1)(react@19.2.3))(svelte@5.58.0(@typescript-eslint/types@8.74.0))(vite@8.3.8)':
     dependencies:
       '@storybook/csf': 0.1.13
-      '@storybook/svelte': 10.6.8(storybook@10.6.8(prettier@3.10.1)(react@19.2.3))(svelte@5.58.0(@typescript-eslint/types@8.73.0))
-      '@sveltejs/vite-plugin-svelte': 7.3.2(svelte@5.58.0(@typescript-eslint/types@8.73.0))(vite@8.3.8)
+      '@storybook/svelte': 10.6.9(storybook@10.6.9(prettier@3.10.1)(react@19.2.3))(svelte@5.58.0(@typescript-eslint/types@8.74.0))
+      '@sveltejs/vite-plugin-svelte': 7.3.2(svelte@5.58.0(@typescript-eslint/types@8.74.0))(vite@8.3.8)
       dedent: 1.7.2
       es-toolkit: 1.52.0
       esrap: 1.4.9
       magic-string: 0.30.21
-      storybook: 10.6.8(prettier@3.10.1)(react@19.2.3)
-      svelte: 5.58.0(@typescript-eslint/types@8.73.0)
-      svelte-ast-print: 0.4.2(svelte@5.58.0(@typescript-eslint/types@8.73.0))
-      vite: 8.3.8(@types/node@26.6.6)(@vitejs/devtools@0.8.3)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
+      storybook: 10.6.9(prettier@3.10.1)(react@19.2.3)
+      svelte: 5.58.0(@typescript-eslint/types@8.74.0)
+      svelte-ast-print: 0.4.2(svelte@5.58.0(@typescript-eslint/types@8.74.0))
+      vite: 8.3.8(@types/node@26.6.11)(@vitejs/devtools@0.8.3)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
       zimmerframe: 1.1.5
     transitivePeerDependencies:
       - babel-plugin-macros
 
-  '@storybook/builder-vite@10.6.8(storybook@10.6.8(prettier@3.10.1)(react@19.2.3))(vite@8.3.8)':
+  '@storybook/builder-vite@10.6.9(storybook@10.6.9(prettier@3.10.1)(react@19.2.3))(vite@8.3.8)':
     dependencies:
-      storybook: 10.6.8(prettier@3.10.1)(react@19.2.3)
+      storybook: 10.6.9(prettier@3.10.1)(react@19.2.3)
       ts-dedent: 2.3.0
-      vite: 8.3.8(@types/node@26.6.6)(@vitejs/devtools@0.8.3)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
+      vite: 8.3.8(@types/node@26.6.11)(@vitejs/devtools@0.8.3)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
 
   '@storybook/csf@0.1.13':
     dependencies:
@@ -5229,33 +5197,33 @@ snapshots:
     dependencies:
       react: 19.2.3
 
-  '@storybook/svelte-vite@10.6.8(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.58.0(@typescript-eslint/types@8.73.0))(vite@8.3.8))(storybook@10.6.8(prettier@3.10.1)(react@19.2.3))(svelte@5.58.0(@typescript-eslint/types@8.73.0))(vite@8.3.8)':
+  '@storybook/svelte-vite@10.6.9(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.58.0(@typescript-eslint/types@8.74.0))(vite@8.3.8))(storybook@10.6.9(prettier@3.10.1)(react@19.2.3))(svelte@5.58.0(@typescript-eslint/types@8.74.0))(vite@8.3.8)':
     dependencies:
-      '@storybook/builder-vite': 10.6.8(storybook@10.6.8(prettier@3.10.1)(react@19.2.3))(vite@8.3.8)
-      '@storybook/svelte': 10.6.8(storybook@10.6.8(prettier@3.10.1)(react@19.2.3))(svelte@5.58.0(@typescript-eslint/types@8.73.0))
-      '@sveltejs/vite-plugin-svelte': 7.3.2(svelte@5.58.0(@typescript-eslint/types@8.73.0))(vite@8.3.8)
+      '@storybook/builder-vite': 10.6.9(storybook@10.6.9(prettier@3.10.1)(react@19.2.3))(vite@8.3.8)
+      '@storybook/svelte': 10.6.9(storybook@10.6.9(prettier@3.10.1)(react@19.2.3))(svelte@5.58.0(@typescript-eslint/types@8.74.0))
+      '@sveltejs/vite-plugin-svelte': 7.3.2(svelte@5.58.0(@typescript-eslint/types@8.74.0))(vite@8.3.8)
       magic-string: 1.4.5
-      storybook: 10.6.8(prettier@3.10.1)(react@19.2.3)
-      svelte: 5.58.0(@typescript-eslint/types@8.73.0)
-      svelte2tsx: 0.7.61(svelte@5.58.0(@typescript-eslint/types@8.73.0))(typescript@5.9.3)
+      storybook: 10.6.9(prettier@3.10.1)(react@19.2.3)
+      svelte: 5.58.0(@typescript-eslint/types@8.74.0)
+      svelte2tsx: 0.7.61(svelte@5.58.0(@typescript-eslint/types@8.74.0))(typescript@5.9.3)
       typescript: 5.9.3
-      vite: 8.3.8(@types/node@26.6.6)(@vitejs/devtools@0.8.3)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
+      vite: 8.3.8(@types/node@26.6.11)(@vitejs/devtools@0.8.3)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
 
-  '@storybook/svelte@10.6.8(storybook@10.6.8(prettier@3.10.1)(react@19.2.3))(svelte@5.58.0(@typescript-eslint/types@8.73.0))':
+  '@storybook/svelte@10.6.9(storybook@10.6.9(prettier@3.10.1)(react@19.2.3))(svelte@5.58.0(@typescript-eslint/types@8.74.0))':
     dependencies:
-      storybook: 10.6.8(prettier@3.10.1)(react@19.2.3)
-      svelte: 5.58.0(@typescript-eslint/types@8.73.0)
+      storybook: 10.6.9(prettier@3.10.1)(react@19.2.3)
+      svelte: 5.58.0(@typescript-eslint/types@8.74.0)
       ts-dedent: 2.3.0
       type-fest: 5.8.0
 
-  '@storybook/sveltekit@10.6.8(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.58.0(@typescript-eslint/types@8.73.0))(vite@8.3.8))(storybook@10.6.8(prettier@3.10.1)(react@19.2.3))(svelte@5.58.0(@typescript-eslint/types@8.73.0))(vite@8.3.8)':
+  '@storybook/sveltekit@10.6.9(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.58.0(@typescript-eslint/types@8.74.0))(vite@8.3.8))(storybook@10.6.9(prettier@3.10.1)(react@19.2.3))(svelte@5.58.0(@typescript-eslint/types@8.74.0))(vite@8.3.8)':
     dependencies:
-      '@storybook/builder-vite': 10.6.8(storybook@10.6.8(prettier@3.10.1)(react@19.2.3))(vite@8.3.8)
-      '@storybook/svelte': 10.6.8(storybook@10.6.8(prettier@3.10.1)(react@19.2.3))(svelte@5.58.0(@typescript-eslint/types@8.73.0))
-      '@storybook/svelte-vite': 10.6.8(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.58.0(@typescript-eslint/types@8.73.0))(vite@8.3.8))(storybook@10.6.8(prettier@3.10.1)(react@19.2.3))(svelte@5.58.0(@typescript-eslint/types@8.73.0))(vite@8.3.8)
-      storybook: 10.6.8(prettier@3.10.1)(react@19.2.3)
-      svelte: 5.58.0(@typescript-eslint/types@8.73.0)
-      vite: 8.3.8(@types/node@26.6.6)(@vitejs/devtools@0.8.3)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
+      '@storybook/builder-vite': 10.6.9(storybook@10.6.9(prettier@3.10.1)(react@19.2.3))(vite@8.3.8)
+      '@storybook/svelte': 10.6.9(storybook@10.6.9(prettier@3.10.1)(react@19.2.3))(svelte@5.58.0(@typescript-eslint/types@8.74.0))
+      '@storybook/svelte-vite': 10.6.9(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.58.0(@typescript-eslint/types@8.74.0))(vite@8.3.8))(storybook@10.6.9(prettier@3.10.1)(react@19.2.3))(svelte@5.58.0(@typescript-eslint/types@8.74.0))(vite@8.3.8)
+      storybook: 10.6.9(prettier@3.10.1)(react@19.2.3)
+      svelte: 5.58.0(@typescript-eslint/types@8.74.0)
+      vite: 8.3.8(@types/node@26.6.11)(@vitejs/devtools@0.8.3)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
     transitivePeerDependencies:
       - '@sveltejs/vite-plugin-svelte'
 
@@ -5263,65 +5231,65 @@ snapshots:
     dependencies:
       acorn: 8.18.0
 
-  '@sveltejs/adapter-auto@8.0.1(@sveltejs/kit@3.4.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.58.0(@typescript-eslint/types@8.73.0))(vite@8.3.8))(svelte@5.58.0(@typescript-eslint/types@8.73.0))(typescript@6.0.3)(vite@8.3.8))':
+  '@sveltejs/adapter-auto@8.0.1(@sveltejs/kit@3.4.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.58.0(@typescript-eslint/types@8.74.0))(vite@8.3.8))(svelte@5.58.0(@typescript-eslint/types@8.74.0))(typescript@6.0.3)(vite@8.3.8))':
     dependencies:
-      '@sveltejs/kit': 3.4.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.58.0(@typescript-eslint/types@8.73.0))(vite@8.3.8))(svelte@5.58.0(@typescript-eslint/types@8.73.0))(typescript@6.0.3)(vite@8.3.8)
+      '@sveltejs/kit': 3.4.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.58.0(@typescript-eslint/types@8.74.0))(vite@8.3.8))(svelte@5.58.0(@typescript-eslint/types@8.74.0))(typescript@6.0.3)(vite@8.3.8)
 
-  '@sveltejs/adapter-static@4.0.1(@sveltejs/kit@3.4.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.58.0(@typescript-eslint/types@8.73.0))(vite@8.3.8))(svelte@5.58.0(@typescript-eslint/types@8.73.0))(typescript@6.0.3)(vite@8.3.8))':
+  '@sveltejs/adapter-static@4.0.1(@sveltejs/kit@3.4.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.58.0(@typescript-eslint/types@8.74.0))(vite@8.3.8))(svelte@5.58.0(@typescript-eslint/types@8.74.0))(typescript@6.0.3)(vite@8.3.8))':
     dependencies:
-      '@sveltejs/kit': 3.4.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.58.0(@typescript-eslint/types@8.73.0))(vite@8.3.8))(svelte@5.58.0(@typescript-eslint/types@8.73.0))(typescript@6.0.3)(vite@8.3.8)
+      '@sveltejs/kit': 3.4.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.58.0(@typescript-eslint/types@8.74.0))(vite@8.3.8))(svelte@5.58.0(@typescript-eslint/types@8.74.0))(typescript@6.0.3)(vite@8.3.8)
 
-  '@sveltejs/enhanced-img@1.0.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.58.0(@typescript-eslint/types@8.73.0))(vite@8.3.8))(@types/node@26.6.6)(svelte@5.58.0(@typescript-eslint/types@8.73.0))(vite@8.3.8)':
+  '@sveltejs/enhanced-img@1.0.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.58.0(@typescript-eslint/types@8.74.0))(vite@8.3.8))(@types/node@26.6.11)(svelte@5.58.0(@typescript-eslint/types@8.74.0))(vite@8.3.8)':
     dependencies:
-      '@sveltejs/vite-plugin-svelte': 7.3.2(svelte@5.58.0(@typescript-eslint/types@8.73.0))(vite@8.3.8)
+      '@sveltejs/vite-plugin-svelte': 7.3.2(svelte@5.58.0(@typescript-eslint/types@8.74.0))(vite@8.3.8)
       magic-string: 1.4.5
-      sharp: 0.35.5(@types/node@26.6.6)
-      svelte: 5.58.0(@typescript-eslint/types@8.73.0)
-      vite: 8.3.8(@types/node@26.6.6)(@vitejs/devtools@0.8.3)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
-      vite-imagetools: 12.0.2(@types/node@26.6.6)(vite@8.3.8)
+      sharp: 0.35.5(@types/node@26.6.11)
+      svelte: 5.58.0(@typescript-eslint/types@8.74.0)
+      vite: 8.3.8(@types/node@26.6.11)(@vitejs/devtools@0.8.3)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
+      vite-imagetools: 12.0.2(@types/node@26.6.11)(vite@8.3.8)
       zimmerframe: 1.1.5
     transitivePeerDependencies:
       - '@types/node'
       - rollup
 
-  '@sveltejs/kit@3.4.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.58.0(@typescript-eslint/types@8.73.0))(vite@8.3.8))(svelte@5.58.0(@typescript-eslint/types@8.73.0))(typescript@6.0.3)(vite@8.3.8)':
+  '@sveltejs/kit@3.4.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.58.0(@typescript-eslint/types@8.74.0))(vite@8.3.8))(svelte@5.58.0(@typescript-eslint/types@8.74.0))(typescript@6.0.3)(vite@8.3.8)':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@rolldown/pluginutils': 1.0.1
       '@standard-schema/spec': 1.1.0
-      '@sveltejs/vite-plugin-svelte': 7.3.2(svelte@5.58.0(@typescript-eslint/types@8.73.0))(vite@8.3.8)
+      '@sveltejs/vite-plugin-svelte': 7.3.2(svelte@5.58.0(@typescript-eslint/types@8.74.0))(vite@8.3.8)
       cookie: 2.0.2
       devalue: 5.9.4
       esm-env: 1.2.2
       magic-string: 1.4.5
       mrmime: 2.0.1
       sirv: 3.0.2
-      svelte: 5.58.0(@typescript-eslint/types@8.73.0)
-      vite: 8.3.8(@types/node@26.6.6)(@vitejs/devtools@0.8.3)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
+      svelte: 5.58.0(@typescript-eslint/types@8.74.0)
+      vite: 8.3.8(@types/node@26.6.11)(@vitejs/devtools@0.8.3)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
     optionalDependencies:
       typescript: 6.0.3
 
   '@sveltejs/load-config@0.2.3': {}
 
-  '@sveltejs/vite-devtools-svelte@0.11.1(@devframes/agentic@1.4.0)(@sveltejs/kit@3.4.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.58.0(@typescript-eslint/types@8.73.0))(vite@8.3.8))(svelte@5.58.0(@typescript-eslint/types@8.73.0))(typescript@6.0.3)(vite@8.3.8))(cac@7.1.1)(srvx@1.0.8)(svelte@5.58.0(@typescript-eslint/types@8.73.0))(vite@8.3.8)':
+  '@sveltejs/vite-devtools-svelte@0.11.1(@devframes/agentic@1.4.0)(@sveltejs/kit@3.4.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.58.0(@typescript-eslint/types@8.74.0))(vite@8.3.8))(svelte@5.58.0(@typescript-eslint/types@8.74.0))(typescript@6.0.3)(vite@8.3.8))(cac@7.1.1)(srvx@1.0.8)(svelte@5.58.0(@typescript-eslint/types@8.74.0))(vite@8.3.8)':
     dependencies:
       devframe: 1.4.0(@devframes/agentic@1.4.0)(cac@7.1.1)(srvx@1.0.8)
-      svelte: 5.58.0(@typescript-eslint/types@8.73.0)
-      vite: 8.3.8(@types/node@26.6.6)(@vitejs/devtools@0.8.3)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
+      svelte: 5.58.0(@typescript-eslint/types@8.74.0)
+      vite: 8.3.8(@types/node@26.6.11)(@vitejs/devtools@0.8.3)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
     optionalDependencies:
-      '@sveltejs/kit': 3.4.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.58.0(@typescript-eslint/types@8.73.0))(vite@8.3.8))(svelte@5.58.0(@typescript-eslint/types@8.73.0))(typescript@6.0.3)(vite@8.3.8)
+      '@sveltejs/kit': 3.4.1(@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.58.0(@typescript-eslint/types@8.74.0))(vite@8.3.8))(svelte@5.58.0(@typescript-eslint/types@8.74.0))(typescript@6.0.3)(vite@8.3.8)
     transitivePeerDependencies:
       - '@devframes/agentic'
       - cac
       - ocache
       - srvx
 
-  '@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.58.0(@typescript-eslint/types@8.73.0))(vite@8.3.8)':
+  '@sveltejs/vite-plugin-svelte@7.3.2(svelte@5.58.0(@typescript-eslint/types@8.74.0))(vite@8.3.8)':
     dependencies:
       deepmerge: 4.3.1
       obug: 3.0.0
-      svelte: 5.58.0(@typescript-eslint/types@8.73.0)
-      vite: 8.3.8(@types/node@26.6.6)(@vitejs/devtools@0.8.3)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
+      svelte: 5.58.0(@typescript-eslint/types@8.74.0)
+      vite: 8.3.8(@types/node@26.6.11)(@vitejs/devtools@0.8.3)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
       vitefu: 1.1.3(vite@8.3.8)
 
   '@testing-library/dom@10.4.1':
@@ -5517,7 +5485,7 @@ snapshots:
 
   '@types/node@16.9.1': {}
 
-  '@types/node@26.6.6':
+  '@types/node@26.6.11':
     dependencies:
       undici-types: 8.9.0
 
@@ -5551,15 +5519,6 @@ snapshots:
       - '@typescript/native'
       - supports-color
 
-  '@typescript-eslint/project-service@8.73.0(supports-color@10.2.2)(typescript@6.0.3)':
-    dependencies:
-      '@typescript-eslint/tsconfig-utils': 8.73.0(typescript@6.0.3)
-      '@typescript-eslint/types': 8.73.0
-      debug: 4.4.3(supports-color@10.2.2)
-      typescript: 6.0.3
-    transitivePeerDependencies:
-      - supports-color
-
   '@typescript-eslint/project-service@8.74.0(supports-color@10.2.2)(typescript@6.0.3)':
     dependencies:
       '@typescript-eslint/tsconfig-utils': 8.74.0(typescript@6.0.3)
@@ -5569,19 +5528,10 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@typescript-eslint/scope-manager@8.73.0':
-    dependencies:
-      '@typescript-eslint/types': 8.73.0
-      '@typescript-eslint/visitor-keys': 8.73.0
-
   '@typescript-eslint/scope-manager@8.74.0':
     dependencies:
       '@typescript-eslint/types': 8.74.0
       '@typescript-eslint/visitor-keys': 8.74.0
-
-  '@typescript-eslint/tsconfig-utils@8.73.0(typescript@6.0.3)':
-    dependencies:
-      typescript: 6.0.3
 
   '@typescript-eslint/tsconfig-utils@8.74.0(typescript@6.0.3)':
     dependencies:
@@ -5600,24 +5550,7 @@ snapshots:
       - '@typescript/native'
       - supports-color
 
-  '@typescript-eslint/types@8.73.0': {}
-
   '@typescript-eslint/types@8.74.0': {}
-
-  '@typescript-eslint/typescript-estree@8.73.0(supports-color@10.2.2)(typescript@6.0.3)':
-    dependencies:
-      '@typescript-eslint/project-service': 8.73.0(supports-color@10.2.2)(typescript@6.0.3)
-      '@typescript-eslint/tsconfig-utils': 8.73.0(typescript@6.0.3)
-      '@typescript-eslint/types': 8.73.0
-      '@typescript-eslint/visitor-keys': 8.73.0
-      debug: 4.4.3(supports-color@10.2.2)
-      minimatch: 11.0.9
-      semver: 7.8.5
-      tinyglobby: 0.2.17
-      ts-api-utils: 2.5.0(typescript@6.0.3)
-      typescript: 6.0.3
-    transitivePeerDependencies:
-      - supports-color
 
   '@typescript-eslint/typescript-estree@8.74.0(supports-color@10.2.2)(typescript@6.0.3)':
     dependencies:
@@ -5634,18 +5567,6 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@typescript-eslint/utils@8.73.0(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)':
-    dependencies:
-      '@eslint-community/eslint-utils': 4.10.1(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))
-      '@typescript-eslint/scope-manager': 8.73.0
-      '@typescript-eslint/types': 8.73.0
-      '@typescript-eslint/typescript-estree': 8.73.0(supports-color@10.2.2)(typescript@6.0.3)
-      eslint: 10.15.0(jiti@2.7.0)(supports-color@10.2.2)
-      typescript: 6.0.3
-    transitivePeerDependencies:
-      - '@typescript/native'
-      - supports-color
-
   '@typescript-eslint/utils@8.74.0(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)':
     dependencies:
       '@eslint-community/eslint-utils': 4.10.1(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))
@@ -5657,11 +5578,6 @@ snapshots:
     transitivePeerDependencies:
       - '@typescript/native'
       - supports-color
-
-  '@typescript-eslint/visitor-keys@8.73.0':
-    dependencies:
-      '@typescript-eslint/types': 8.73.0
-      eslint-visitor-keys: 5.0.1
 
   '@typescript-eslint/visitor-keys@8.74.0':
     dependencies:
@@ -5677,7 +5593,7 @@ snapshots:
       local-pkg: 2.0.0
       nostics: 1.4.0
       package-manager-detector: 1.9.0
-      vite: 8.3.8(@types/node@26.6.6)(@vitejs/devtools@0.8.3)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
+      vite: 8.3.8(@types/node@26.6.11)(@vitejs/devtools@0.8.3)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
     transitivePeerDependencies:
       - '@devframes/agentic'
       - cac
@@ -5703,7 +5619,7 @@ snapshots:
       nostics: 1.4.0
       obug: 3.0.0
       pathe: 2.0.3
-      vite: 8.3.8(@types/node@26.6.6)(@vitejs/devtools@0.8.3)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
+      vite: 8.3.8(@types/node@26.6.11)(@vitejs/devtools@0.8.3)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
     transitivePeerDependencies:
       - '@devframes/plugin-inspect--assets'
       - '@devframes/plugin-messages--assets'
@@ -6005,21 +5921,21 @@ snapshots:
 
   escape-string-regexp@4.0.0: {}
 
-  eslint-config-prettier@10.1.8(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2)):
+  eslint-config-prettier@10.1.9(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2)):
     dependencies:
       eslint: 10.15.0(jiti@2.7.0)(supports-color@10.2.2)
 
-  eslint-plugin-storybook@10.6.8(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3):
+  eslint-plugin-storybook@10.6.9(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3):
     dependencies:
-      '@typescript-eslint/types': 8.73.0
-      '@typescript-eslint/utils': 8.73.0(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)
+      '@typescript-eslint/types': 8.74.0
+      '@typescript-eslint/utils': 8.74.0(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)
       eslint: 10.15.0(jiti@2.7.0)(supports-color@10.2.2)
     transitivePeerDependencies:
       - '@typescript/native'
       - supports-color
       - typescript
 
-  eslint-plugin-svelte@3.24.1(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))(svelte@5.58.0(@typescript-eslint/types@8.73.0)):
+  eslint-plugin-svelte@3.24.1(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))(svelte@5.58.0(@typescript-eslint/types@8.74.0)):
     dependencies:
       '@eslint-community/eslint-utils': 4.10.1(eslint@10.15.0(jiti@2.7.0)(supports-color@10.2.2))
       '@jridgewell/sourcemap-codec': 1.6.0
@@ -6031,9 +5947,9 @@ snapshots:
       postcss-load-config: 3.1.4(postcss@8.5.32)
       postcss-safe-parser: 7.1.0(postcss@8.5.32)
       semver: 7.8.5
-      svelte-eslint-parser: 1.12.0(svelte@5.58.0(@typescript-eslint/types@8.73.0))
+      svelte-eslint-parser: 1.12.0(svelte@5.58.0(@typescript-eslint/types@8.74.0))
     optionalDependencies:
-      svelte: 5.58.0(@typescript-eslint/types@8.73.0)
+      svelte: 5.58.0(@typescript-eslint/types@8.74.0)
     transitivePeerDependencies:
       - ts-node
 
@@ -6121,11 +6037,11 @@ snapshots:
     dependencies:
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  esrap@2.4.2(@typescript-eslint/types@8.73.0):
+  esrap@2.4.2(@typescript-eslint/types@8.74.0):
     dependencies:
       '@jridgewell/sourcemap-codec': 1.6.0
     optionalDependencies:
-      '@typescript-eslint/types': 8.73.0
+      '@typescript-eslint/types': 8.74.0
 
   esrecurse@4.3.0:
     dependencies:
@@ -6469,11 +6385,11 @@ snapshots:
 
   lines-and-columns@1.2.4: {}
 
-  lint-staged@17.6.2:
+  lint-staged@17.6.3:
     dependencies:
       picomatch: 4.0.7
       string-argv: 0.4.0
-      tinyexec: 1.3.1
+      tinyexec: 1.4.0
     optionalDependencies:
       yaml: 2.9.1
 
@@ -6534,11 +6450,11 @@ snapshots:
 
   mdn-data@2.27.1: {}
 
-  mdsvex@1.0.1(svelte@5.58.0(@typescript-eslint/types@8.73.0))(vite@8.3.8):
+  mdsvex@1.0.1(svelte@5.58.0(@typescript-eslint/types@8.74.0))(vite@8.3.8):
     dependencies:
       '@ampproject/remapping': 2.3.0
       '@mdsvex/parse': 1.0.0
-      '@mdsvex/render': 1.0.0(svelte@5.58.0(@typescript-eslint/types@8.73.0))
+      '@mdsvex/render': 1.0.0(svelte@5.58.0(@typescript-eslint/types@8.74.0))
       '@twinkleplop/annotation': 0.1.8
       '@twinkleplop/bash': 0.1.8
       '@twinkleplop/c': 0.2.2
@@ -6571,7 +6487,7 @@ snapshots:
       es-module-lexer: 1.7.0
       temml: 0.14.0
     optionalDependencies:
-      vite: 8.3.8(@types/node@26.6.6)(@vitejs/devtools@0.8.3)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
+      vite: 8.3.8(@types/node@26.6.11)(@vitejs/devtools@0.8.3)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
     transitivePeerDependencies:
       - svelte
 
@@ -6830,10 +6746,10 @@ snapshots:
     dependencies:
       prettier: 3.10.1
 
-  prettier-plugin-svelte@4.2.0(prettier@3.10.1)(svelte@5.58.0(@typescript-eslint/types@8.73.0)):
+  prettier-plugin-svelte@4.2.0(prettier@3.10.1)(svelte@5.58.0(@typescript-eslint/types@8.74.0)):
     dependencies:
       prettier: 3.10.1
-      svelte: 5.58.0(@typescript-eslint/types@8.73.0)
+      svelte: 5.58.0(@typescript-eslint/types@8.74.0)
 
   prettier@3.10.1: {}
 
@@ -6944,7 +6860,7 @@ snapshots:
 
   semver@7.8.5: {}
 
-  sharp@0.35.5(@types/node@26.6.6):
+  sharp@0.35.5(@types/node@26.6.11):
     dependencies:
       '@img/colour': 1.1.0
       detect-libc: 2.1.2
@@ -6975,7 +6891,7 @@ snapshots:
       '@img/sharp-win32-arm64': 0.35.5
       '@img/sharp-win32-ia32': 0.35.5
       '@img/sharp-win32-x64': 0.35.5
-      '@types/node': 26.6.6
+      '@types/node': 26.6.11
 
   shebang-command@2.0.0:
     dependencies:
@@ -7007,7 +6923,7 @@ snapshots:
 
   srvx@1.0.8: {}
 
-  storybook@10.6.8(prettier@3.10.1)(react@19.2.3):
+  storybook@10.6.9(prettier@3.10.1)(react@19.2.3):
     dependencies:
       '@storybook/global': 5.0.0
       '@storybook/icons': 2.1.0(react@19.2.3)
@@ -7128,13 +7044,13 @@ snapshots:
       has-flag: 5.0.1
       supports-color: 10.2.2
 
-  svelte-ast-print@0.4.2(svelte@5.58.0(@typescript-eslint/types@8.73.0)):
+  svelte-ast-print@0.4.2(svelte@5.58.0(@typescript-eslint/types@8.74.0)):
     dependencies:
       esrap: 1.2.2
-      svelte: 5.58.0(@typescript-eslint/types@8.73.0)
+      svelte: 5.58.0(@typescript-eslint/types@8.74.0)
       zimmerframe: 1.1.2
 
-  svelte-check@4.7.8(picomatch@4.0.7)(svelte@5.58.0(@typescript-eslint/types@8.73.0))(typescript@6.0.3):
+  svelte-check@4.7.8(picomatch@4.0.7)(svelte@5.58.0(@typescript-eslint/types@8.74.0))(typescript@6.0.3):
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@sveltejs/load-config': 0.2.3
@@ -7142,12 +7058,12 @@ snapshots:
       fdir: 6.5.0(picomatch@4.0.7)
       picocolors: 1.1.1
       sade: 1.8.1
-      svelte: 5.58.0(@typescript-eslint/types@8.73.0)
+      svelte: 5.58.0(@typescript-eslint/types@8.74.0)
       typescript: 6.0.3
     transitivePeerDependencies:
       - picomatch
 
-  svelte-eslint-parser@1.12.0(svelte@5.58.0(@typescript-eslint/types@8.73.0)):
+  svelte-eslint-parser@1.12.0(svelte@5.58.0(@typescript-eslint/types@8.74.0)):
     dependencies:
       eslint-scope: 8.4.0
       eslint-visitor-keys: 4.2.1
@@ -7157,16 +7073,16 @@ snapshots:
       postcss-selector-parser: 7.1.6
       semver: 7.8.5
     optionalDependencies:
-      svelte: 5.58.0(@typescript-eslint/types@8.73.0)
+      svelte: 5.58.0(@typescript-eslint/types@8.74.0)
 
-  svelte2tsx@0.7.61(svelte@5.58.0(@typescript-eslint/types@8.73.0))(typescript@5.9.3):
+  svelte2tsx@0.7.61(svelte@5.58.0(@typescript-eslint/types@8.74.0))(typescript@5.9.3):
     dependencies:
       dedent-js: 1.0.1
       scule: 1.3.0
-      svelte: 5.58.0(@typescript-eslint/types@8.73.0)
+      svelte: 5.58.0(@typescript-eslint/types@8.74.0)
       typescript: 5.9.3
 
-  svelte@5.58.0(@typescript-eslint/types@8.73.0):
+  svelte@5.58.0(@typescript-eslint/types@8.74.0):
     dependencies:
       '@jridgewell/remapping': 2.3.5
       '@jridgewell/sourcemap-codec': 1.6.0
@@ -7178,7 +7094,7 @@ snapshots:
       clsx: 2.1.1
       devalue: 5.9.4
       esm-env: 1.2.2
-      esrap: 2.4.2(@typescript-eslint/types@8.73.0)
+      esrap: 2.4.2(@typescript-eslint/types@8.74.0)
       is-reference: 3.0.3
       locate-character: 3.0.0
       magic-string: 0.30.21
@@ -7205,6 +7121,8 @@ snapshots:
   tinycolor2@1.6.0: {}
 
   tinyexec@1.3.1: {}
+
+  tinyexec@1.4.0: {}
 
   tinyglobby@0.2.17:
     dependencies:
@@ -7305,17 +7223,17 @@ snapshots:
     optionalDependencies:
       typescript: 6.0.3
 
-  vite-imagetools@12.0.2(@types/node@26.6.6)(vite@8.3.8):
+  vite-imagetools@12.0.2(@types/node@26.6.11)(vite@8.3.8):
     dependencies:
       '@rollup/pluginutils': 5.4.0
       imagetools-core: 12.0.0
-      sharp: 0.35.5(@types/node@26.6.6)
-      vite: 8.3.8(@types/node@26.6.6)(@vitejs/devtools@0.8.3)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
+      sharp: 0.35.5(@types/node@26.6.11)
+      vite: 8.3.8(@types/node@26.6.11)(@vitejs/devtools@0.8.3)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
     transitivePeerDependencies:
       - '@types/node'
       - rollup
 
-  vite@8.3.8(@types/node@26.6.6)(@vitejs/devtools@0.8.3)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1):
+  vite@8.3.8(@types/node@26.6.11)(@vitejs/devtools@0.8.3)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -7323,7 +7241,7 @@ snapshots:
       rolldown: 1.2.19
       tinyglobby: 0.2.17
     optionalDependencies:
-      '@types/node': 26.6.6
+      '@types/node': 26.6.11
       '@vitejs/devtools': 0.8.3(crossws@0.4.17(srvx@1.0.8))(srvx@1.0.8)(vite@8.3.8)
       esbuild: 0.28.2
       fsevents: 2.3.3
@@ -7332,7 +7250,7 @@ snapshots:
 
   vitefu@1.1.3(vite@8.3.8):
     optionalDependencies:
-      vite: 8.3.8(@types/node@26.6.6)(@vitejs/devtools@0.8.3)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
+      vite: 8.3.8(@types/node@26.6.11)(@vitejs/devtools@0.8.3)(esbuild@0.28.2)(jiti@2.7.0)(yaml@2.9.1)
 
   webpack-virtual-modules@0.6.2: {}
 

@@ -2,7 +2,6 @@
 	import { m } from '#lib';
 	import { Markdown } from '#lib/components/ui/index.ts';
 	import { H1 } from '#lib/components/ui/index.ts';
-	import { config } from '#lib/config.ts';
 	import type { PageProps } from './$types';
 
 	let { data }: PageProps = $props();
@@ -12,11 +11,6 @@
 <article>
 	<header>
 		<H1>{m.about()}</H1>
-		<small>
-			<a href="https://{config.src}/edit/main/content/about/index.md" target="_blank">
-				{m.post_suggest_changes()}
-			</a>
-		</small>
 	</header>
 	<section>
 		<Markdown>

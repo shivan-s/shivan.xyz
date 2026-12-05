@@ -5,35 +5,13 @@
     import { Age } from "#lib/components/ui/index.ts"
 </script>
 
-## Who am I?
-
-<Figure src={ShivanSivakumaran} alt="Black and white image of a man smiling" caption="Me at a Dance Festival" />
-
 My name is Shivan (pronounced Shiv-arn), written as `ஷிவன்` in [Tamil](https://en.wikipedia.org/wiki/Tamil_language).
 
-I am [Kiwi](https://en.wikipedia.org/wiki/Tamil_language) born 🇳🇿 with [Sri Lankan Tamil](https://en.wikipedia.org/wiki/Sri_Lankan_Tamils) 🇱🇰 heritage.
+I am [Kiwi](https://en.wikipedia.org/wiki/Tamil_language) born 🇳🇿 with [Sri Lankan Tamil](https://en.wikipedia.org/wiki/Sri_Lankan_Tamils) 🇱🇰 heritage. I currently live in [Melbourne, Australia](https://en.wikipedia.org/wiki/Melbourne)🇦🇺 with my beautiful wife.
 
-I currently work as a _[Software Developer](https://en.wikipedia.org/wiki/Programmer)_ after 7 years working as an _[Optometrist](https://en.wikipedia.org/wiki/Optometry)_.
+I currently work as a [software developer](https://en.wikipedia.org/wiki/Programmer) after 7 years working as an [optometrist](https://en.wikipedia.org/wiki/Optometry).
 
-## What am I up to now?
-
-<a href="./now" target="_blank">See...</a>
-
-## What Is The Purpose Of This Website?
-
-This is my digital garden. It's my stake on the internet.
-
-It's a vessel for my thoughts through writing as well as various others forms of creativity.
-
-I want to be okay with sharing my thoughts and putting it out there into the world for those who care to listen.
-
-<a href="https://github.com/shivan-s/shivan.xyz" target="_blank">Here is a link to the repository that contains code for this website.</a>
-
-<br/>
-
-<br/>
-
-<a href="./qr" target="_blank">QR Code!</a>
+<Figure src={ShivanSivakumaran} alt="Black and white image of a man smiling" caption="Me at a Dance Festival" />
 
 ## Milestones
 
@@ -42,19 +20,10 @@ I want to be okay with sharing my thoughts and putting it out there into the wor
 - _2016_: Graduated from the [University of Auckland](https://www.auckland.ac.nz/en.html) as a fully qualified [optometrist](https://en.wikipedia.org/wiki/Optometry) and moved down to [Christchurch](https://en.wikipedia.org/wiki/Christchurch) to start my working life; moved to Christchurch
 - _2020_: [Began writing online](/posts/why-create-a-blog)
 - _2021_: Moved back to Palmerston North to focus on a career change away from optometry into software development.
-- _2023_: Started a new career as a web developer.
+- _2023_: Started a new career as a software developer.
 - _2026_: Moved to Melbourne, Australia
+- _2026_: Got Married!
 
 ## Where have I been / Where do I want to go?
 
 <MyMap/>
-
-## Where Else Am I?
-
-I am also on:
-
-- [BlueSky](https://bsky.app/profile/shivan.xyz)
-- [GitHub](https://github.com/shivan-s)
-- [YouTube](https://youtube.com/c/shivansivakumaran)
-- [LinkedIn](https://linkedin.com/shivan-sivakumaran)
-- [Twitch](https://twitch.com/shivan__s)

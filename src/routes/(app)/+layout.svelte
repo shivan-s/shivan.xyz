@@ -14,6 +14,7 @@
 <style>
 	main {
 		inline-size: 100%;
+		block-size: 100%;
 		padding-inline: var(--variable-gap);
 	}
 </style>

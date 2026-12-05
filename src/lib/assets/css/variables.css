@@ -1,12 +1,4 @@
 :root {
-	/* Gap */
-	--gap-normal: 1rem;
-	--gap: var(--gap-normal);
-	--gap-small: 0.5rem;
-	--gap-large: 1.5rem;
-	--letter-gap: 1ch;
-	--variable-gap: calc(8px + 1.5625vw);
-
 	/* Padding */
 	--padding-normal: 1rem;
 	--padding: var(--padding-normal);
@@ -19,6 +11,14 @@
 	--margin: var(--margin-normal);
 	--margin-small: 0.5rem;
 	--margin-large: 2rem;
+
+	/* Gap */
+	--gap-normal: 1rem;
+	--gap: var(--gap-normal);
+	--gap-small: 0.5rem;
+	--gap-large: 1.5rem;
+	--letter-gap: 1ch;
+	--variable-gap: calc(8px + 1.5625vw);
 
 	/* Font Size */
 	--font-size-normal: 1rem;
@@ -42,7 +42,8 @@
 		var(--box-shadow-spread-radius) var(--box-shadow-color);
 
 	/* Widths */
-	--max-width: 60ch;
+	--max-inline-size: 60ch;
+	--max-width: var(--max-inline-size);
 	--offset-width: calc(-0.9 * var(--variable-gap));
 
 	/* Filters */

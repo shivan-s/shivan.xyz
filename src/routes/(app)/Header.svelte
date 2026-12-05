@@ -22,9 +22,8 @@
 		</a>
 		<ul>
 			{#each links as { url, label }, idx (idx)}
-				{const href = resolve(url)}
 				<li>
-					<a aria-current={page.url.pathname === href ? 'page' : null} {href}>
+					<a aria-current={page.url.pathname === resolve(url) ? 'page' : null} href={resolve(url)}>
 						{label.toLowerCase()}
 					</a>
 				</li>

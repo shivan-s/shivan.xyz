@@ -12,12 +12,13 @@
 
 <style>
 	h1 {
-		width: fit-content;
+		inline-size: fit-content;
 		color: var(--primary-color);
 		font-family: 'Optician Sans', sans-serif;
 		transform: rotate(-1deg);
 		transition: transform 0.4s ease-in-out;
 		view-transition-name: var(--vtn);
+		overflow-wrap: anywhere;
 
 		&:hover {
 			transform: rotate(0deg);

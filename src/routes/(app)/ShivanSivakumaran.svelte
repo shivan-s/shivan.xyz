@@ -32,6 +32,7 @@
 		opacity: 1;
 		transform: scale(1) translateY(0);
 		animation: move 1s infinite;
+		overflow: hidden;
 		@starting-style {
 			filter: drop-shadow(0 0 0 var(--primary-color));
 			opacity: 0.01;

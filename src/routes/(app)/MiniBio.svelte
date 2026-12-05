@@ -115,7 +115,8 @@
 		block-size: 100%;
 		align-items: center;
 		& > div {
-			display: grid;
+			display: flex;
+			flex-direction: column;
 			gap: var(--gap);
 			inline-size: fit-content;
 			max-inline-size: var(--max-inline-size);
@@ -126,6 +127,8 @@
 					& > h1 {
 						font-size: 2lh;
 						margin-block-end: 0;
+						overflow-wrap: anywhere;
+						hyphens: auto;
 					}
 					& > p {
 						color: var(--medium-grey);
@@ -141,6 +144,7 @@
 					padding-inline-start: 0;
 					list-style: none;
 					display: flex;
+					flex-wrap: wrap;
 					gap: var(--gap-small);
 					align-items: center;
 				}

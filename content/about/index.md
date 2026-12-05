@@ -11,7 +11,7 @@ I am [Kiwi](https://en.wikipedia.org/wiki/Tamil_language) born 🇳🇿 with [Sr
 
 I currently work as a [software developer](https://en.wikipedia.org/wiki/Programmer) after 7 years working as an [optometrist](https://en.wikipedia.org/wiki/Optometry).
 
-<Figure src={ShivanSivakumaran} alt="Black and white image of a man smiling" caption="Me at a Dance Festival" />
+<Figure src={ShivanSivakumaran} alt="Black and white of a man smiling" caption="Me at a Dance Festival" />
 
 ## Milestones
 

@@ -5,7 +5,7 @@ summary: I need to remind myself that life is more nuanced.
 draft: false
 cover:
   image: bw.jpg
-  alt: Black and white photo of a man
+  alt: Black and white of a man
   caption: Life is complex. Just don't forget it.
 atUri: 'at://did:plc:hwoz3olcp7bjyvzxn6uxiuei/site.standard.document/3mv7kmd745e2z'
 ---

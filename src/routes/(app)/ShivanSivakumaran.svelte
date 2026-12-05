@@ -5,7 +5,7 @@
 <enhanced:img
 	class="img"
 	src={ShivanSivakumaran}
-	alt="Black and white photo of a man smiling, who is Shivan Sivakumaran"
+	alt="Man smiling in Black and White who is Shivan Sivakumaran"
 	title="Shivan Sivakumaran"
 />
 

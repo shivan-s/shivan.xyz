@@ -22,7 +22,7 @@ export default defineConfig({
 				toc(),
 				linkCheck(),
 				codeBlocks(),
-				externalLinks(),
+				externalLinks({ target: '_blank' }),
 				pageData({
 					excerpt: false,
 					edit_url:

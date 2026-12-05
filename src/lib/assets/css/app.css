@@ -31,7 +31,7 @@ html {
 body {
 	display: grid;
 	min-block-size: 100dvh;
-	grid-template-rows: 4rem auto 4rem;
+	grid-template-rows: min-content auto min-content;
 	color: var(--color);
 	background-color: var(--background-color);
 	transition:
@@ -57,7 +57,8 @@ a {
 			sans-serif;
 	}
 
-	&:hover {
+	&:hover,
+	&[aria-current='page'] {
 		color: var(--alternative-color);
 		text-decoration: underline solid;
 		text-shadow: 0 0 1rem var(--alternative-color);
@@ -65,6 +66,19 @@ a {
 
 	&:active {
 		text-shadow: none;
+	}
+}
+
+img {
+	object-fit: contain;
+	opacity: 1;
+	transition: opacity 0.3s ease-in-out;
+	color: var(--light-grey);
+	border-radius: var(--border-radius);
+	font-weight: 100;
+
+	@starting-style {
+		opacity: 0;
 	}
 }
 

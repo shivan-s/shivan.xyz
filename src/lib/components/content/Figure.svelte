@@ -1,16 +1,17 @@
 <script lang="ts">
 	import { m } from '#lib';
 	import { X } from '@lucide/svelte';
+	import type { Picture } from '@sveltejs/enhanced-img';
 
 	interface Props {
-		src: string;
+		src: Picture | string;
 		alt: string;
 		caption: string;
 		title?: string;
 		autoDimensions?: boolean;
 	}
 	let { src, alt, caption, title = caption, autoDimensions = false }: Props = $props();
-	const popoverId = crypto.randomUUID();
+	const popoverId = $props.id();
 </script>
 
 <!--

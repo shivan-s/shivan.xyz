@@ -41,7 +41,7 @@
 		"@mdsvex/plugin-external-links": "^0.1.1",
 		"@mdsvex/plugin-link-check": "^0.1.1",
 		"@mdsvex/plugin-page-data": "^0.1.2",
-		"@mdsvex/plugin-toc": "^0.1.2",
+		"@mdsvex/plugin-toc": "^0.2.0",
 		"@mdsvex/prettier-plugin": "^0.1.3",
 		"@playwright/test": "^1.65.2",
 		"@qr-platform/qr-code.js": "^0.20.14",

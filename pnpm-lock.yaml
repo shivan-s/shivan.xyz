@@ -216,8 +216,8 @@ importers:
         specifier: ^0.1.2
         version: 0.1.2(mdsvex@1.2.0(svelte@5.60.2(@typescript-eslint/types@8.74.0))(vite@8.4.1))
       '@mdsvex/plugin-toc':
-        specifier: ^0.1.2
-        version: 0.1.2(mdsvex@1.2.0(svelte@5.60.2(@typescript-eslint/types@8.74.0))(vite@8.4.1))(svelte@5.60.2(@typescript-eslint/types@8.74.0))
+        specifier: ^0.2.0
+        version: 0.2.0(mdsvex@1.2.0(svelte@5.60.2(@typescript-eslint/types@8.74.0))(vite@8.4.1))(svelte@5.60.2(@typescript-eslint/types@8.74.0))
       '@mdsvex/prettier-plugin':
         specifier: ^0.1.3
         version: 0.1.3(prettier@3.10.2)
@@ -1231,8 +1231,8 @@ packages:
     peerDependencies:
       mdsvex: ^1.1.0
 
-  '@mdsvex/plugin-toc@0.1.2':
-    resolution: {integrity: sha512-phW4vfZ+AEQM1DCxKz4IEhXXWuTIaaVw5itVnCESb4hWJzZiRwguVYZSXqulDKpK3EP7ie4JC/1iwz6cQOWNhQ==}
+  '@mdsvex/plugin-toc@0.2.0':
+    resolution: {integrity: sha512-UvRubzmsVbyS2x6h/4YGCCJEB3jyiEegOIgUDpzRiht8rToWih/7l8hPhYxLjtUOQHW0fqHSxarTDNCY4UzVPQ==}
     peerDependencies:
       mdsvex: ^1.1.0
       svelte: ^5.20.0
@@ -4740,7 +4740,7 @@ snapshots:
     dependencies:
       mdsvex: 1.2.0(svelte@5.60.2(@typescript-eslint/types@8.74.0))(vite@8.4.1)
 
-  '@mdsvex/plugin-toc@0.1.2(mdsvex@1.2.0(svelte@5.60.2(@typescript-eslint/types@8.74.0))(vite@8.4.1))(svelte@5.60.2(@typescript-eslint/types@8.74.0))':
+  '@mdsvex/plugin-toc@0.2.0(mdsvex@1.2.0(svelte@5.60.2(@typescript-eslint/types@8.74.0))(vite@8.4.1))(svelte@5.60.2(@typescript-eslint/types@8.74.0))':
     dependencies:
       mdsvex: 1.2.0(svelte@5.60.2(@typescript-eslint/types@8.74.0))(vite@8.4.1)
       svelte: 5.60.2(@typescript-eslint/types@8.74.0)

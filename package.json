@@ -55,7 +55,7 @@
 		"@sveltejs/vite-plugin-svelte": "^7.3.3",
 		"@twinkleplop/theme-catppuccin": "^0.1.7",
 		"@types/node": "^26.6.11",
-		"@vitejs/devtools": "^0.8.3",
+		"@vitejs/devtools": "^0.9.1",
 		"date-fns": "^4.4.0",
 		"eslint": "^10.16.0",
 		"eslint-config-prettier": "^10.1.9",

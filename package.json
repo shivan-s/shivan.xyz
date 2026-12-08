@@ -71,7 +71,7 @@
 		"prettier-plugin-sort-json": "^4.3.0",
 		"prettier-plugin-svelte": "^4.2.0",
 		"reveal.js": "^6.0.2",
-		"storybook": "^10.6.9",
+		"storybook": "^11.0.2",
 		"stylelint": "^17.16.0",
 		"stylelint-config-standard": "^40.0.0",
 		"svelte": "^5.60.2",

@@ -33,7 +33,7 @@
 	"devDependencies": {
 		"@eslint/compat": "^2.1.1",
 		"@eslint/js": "^10.0.1",
-		"@inlang/paraglide-js": "^3.3.0",
+		"@inlang/paraglide-js": "^3.5.0",
 		"@inlang/paraglide-js-svelte": "^1.0.6",
 		"@lucide/svelte": "^1.88.0",
 		"@mdsvex/plugin-anchors": "^0.1.1",

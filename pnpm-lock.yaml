@@ -192,11 +192,11 @@ importers:
         specifier: ^10.0.1
         version: 10.0.1(eslint@10.16.0(jiti@2.7.0))
       '@inlang/paraglide-js':
-        specifier: ^3.3.0
-        version: 3.3.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3)(vite@8.4.1)
+        specifier: ^3.5.0
+        version: 3.5.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3)(vite@8.4.1)
       '@inlang/paraglide-js-svelte':
         specifier: ^1.0.6
-        version: 1.0.6(@inlang/paraglide-js@3.3.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3)(vite@8.4.1))(svelte@5.60.2(@typescript-eslint/types@8.74.0))
+        version: 1.0.6(@inlang/paraglide-js@3.5.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3)(vite@8.4.1))(svelte@5.60.2(@typescript-eslint/types@8.74.0))
       '@lucide/svelte':
         specifier: ^1.88.0
         version: 1.88.0(svelte@5.60.2(@typescript-eslint/types@8.74.0))
@@ -974,8 +974,8 @@ packages:
       '@inlang/paraglide-js': '>=2.11.0 <4'
       svelte: ^5.0.0
 
-  '@inlang/paraglide-js@3.3.0':
-    resolution: {integrity: sha512-pb1QTF6K7RUSS81OxJWVNqQWbn6EqflMB8CIJUOnrj/CPhcvzX/cHnMRA21v5OouxueCl+TTN+gIZJUyMY5eJA==}
+  '@inlang/paraglide-js@3.5.0':
+    resolution: {integrity: sha512-/Fu9qVrlUWBnN8l0IRqXJ+rlay8/KsL5sDkLTiM0rMhKW+HgFPaumDZUNwiC3UrHN6KoGoALFa3wlRYr99Wt1g==}
     hasBin: true
     peerDependencies:
       eslint: ^9.0.0 || ^10.0.0
@@ -3902,12 +3902,12 @@ snapshots:
   '@img/sharp-win32-x64@0.35.5':
     optional: true
 
-  '@inlang/paraglide-js-svelte@1.0.6(@inlang/paraglide-js@3.3.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3)(vite@8.4.1))(svelte@5.60.2(@typescript-eslint/types@8.74.0))':
+  '@inlang/paraglide-js-svelte@1.0.6(@inlang/paraglide-js@3.5.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3)(vite@8.4.1))(svelte@5.60.2(@typescript-eslint/types@8.74.0))':
     dependencies:
-      '@inlang/paraglide-js': 3.3.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3)(vite@8.4.1)
+      '@inlang/paraglide-js': 3.5.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3)(vite@8.4.1)
       svelte: 5.60.2(@typescript-eslint/types@8.74.0)
 
-  '@inlang/paraglide-js@3.3.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3)(vite@8.4.1)':
+  '@inlang/paraglide-js@3.5.0(eslint@10.16.0(jiti@2.7.0))(typescript@6.0.3)(vite@8.4.1)':
     dependencies:
       '@inlang/recommend-sherlock': 0.2.1
       '@inlang/sdk': 4.2.0

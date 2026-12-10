@@ -17,7 +17,7 @@ The wedding day was so special, being surrounded by friends and family. I feel s
 
 I am slowly adjusting to my new life here in Melbourne. I'm continuing [BJJ](https://en.wikipedia.org/wiki/Brazilian_jiu-jitsu) (after starting back in 2023) at [Raptor BJJ](https://www.raptortaekwondo.com.au/raptor-jiu-jitsu), regular gym, and Latin dance (primarily Salsa). In place of [Pole Dance](https://en.wikipedia.org/wiki/Pole_sports), I have now started [Yoga](https://en.wikipedia/wiki/Yoga) at [Om Som](https://omsom.yoga/).
 
-I've successfully converted my New Zealand PPL licencse to an Australian version, and done most of the paper work. All I need to do now is get more familiar with the [Moorabin](https://moorabbinairport.com.au/) airfield and actually get up there.
+I've successfully converted my New Zealand PPL license to an Australian version, and done most of the paper work. All I need to do now is get more familiar with the [Moorabin](https://moorabbinairport.com.au/) airfield and actually get up there.
 
 I've been reading the [Hunger Games](https://en.wikipedia.org/wiki/The_Hunger_Games) genre by Suzanne Collins, and as I write this, I have one book to finish, which is _The Ballad of Songbirds and Snakes_ (which I'm about 150 pages off finishing). I also watched _Sunrise on the Reaping_ in cinemas and enjoyed it. In future, I want to make a dedicated section on this website to showcase any significant film or books that I have read and want to document.
 

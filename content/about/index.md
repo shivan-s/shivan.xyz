@@ -19,7 +19,7 @@ I currently work as a [software developer](https://en.wikipedia.org/wiki/Program
 - _2011_: Moved to Auckland to start university
 - _2016_: Graduated from the [University of Auckland](https://www.auckland.ac.nz/en.html) as a fully qualified [optometrist](https://en.wikipedia.org/wiki/Optometry) and moved down to [Christchurch](https://en.wikipedia.org/wiki/Christchurch) to start my working life; moved to Christchurch
 - _2020_: [Began writing online](/posts/why-create-a-blog)
-- _December 2021: Moved back to Palmerston North to focus on a career change away from optometry into software development.
+- _December 2021_: Moved back to Palmerston North to focus on a career change away from optometry into software development.
 - _March 2023_: Started a new career as a software developer.
 - _2024_: [Quit drinking alcohol](/posts/alcohol-free).
 - _February 2026_: Awarded by [Blue Belt in Brazilian Jiu-Jitsu](/posts/blue-belt).

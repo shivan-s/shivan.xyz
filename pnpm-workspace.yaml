@@ -2,13 +2,8 @@ allowBuilds:
   esbuild: true
   sharp: true
 
-ignoredBuiltDependencies:
-  - sharp
-
-onlyBuiltDependencies:
-  - esbuild
-
 engineStrict: true
 
-minimumReleaseAgeExclude:
-  - '@sveltejs/kit@3.4.1'
+permissions:
+  '@sveltejs/vite-devtools-svelte':
+    skills: false

@@ -19,7 +19,7 @@ export default defineConfig({
 		mdsvex({
 			plugins: [
 				anchors(),
-				toc(),
+				toc({ positions: true }),
 				linkCheck(),
 				codeBlocks(),
 				externalLinks({ target: '_blank' }),

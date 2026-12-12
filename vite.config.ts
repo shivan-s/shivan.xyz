@@ -7,6 +7,7 @@ import { mdsvex } from 'mdsvex';
 import { page_data as pageData } from '@mdsvex/plugin-page-data';
 import { anchors } from '@mdsvex/plugin-anchors';
 import { toc } from '@mdsvex/plugin-toc';
+import { callouts } from '@mdsvex/plugin-callouts';
 import { link_check as linkCheck } from '@mdsvex/plugin-link-check';
 import { code_blocks as codeBlocks } from '@mdsvex/plugin-code-blocks';
 import { external_links as externalLinks } from '@mdsvex/plugin-external-links';
@@ -16,6 +17,7 @@ import { defineConfig } from 'vite';
 export default defineConfig({
 	devtools: { apply: 'serve', clientAuth: false },
 	plugins: [
+		svelteDevtools(),
 		mdsvex({
 			plugins: [
 				anchors(),
@@ -28,15 +30,16 @@ export default defineConfig({
 					edit_url:
 						'https://github.com/shivan-s/shivan.xyz/edit/main/content/posts/{data.meta.slug}/index.md',
 					last_modified: 'git'
-				})
+				}),
+				callouts()
 			],
 			heading_ids: true,
 			smart_punctuation: true,
 			import_images: { enhanced: true },
+			components: '#lib/markdown.ts',
 			extensions: ['.svx', '.md']
 		}),
 		enhancedImages(),
-		svelteDevtools(),
 		sveltekit({
 			preprocess: [vitePreprocess()],
 			experimental: {
@@ -44,13 +47,7 @@ export default defineConfig({
 			},
 			adapter: adapter(),
 			alias: {
-				YouTube: './src/lib/components/content/YouTube.svelte',
-				Figure: './src/lib/components/content/Figure.svelte',
-				BlockQuote: './src/lib/components/content/BlockQuote.svelte',
-				Highlight: './src/lib/components/ui/Highlight.svelte'
-			},
-			version: {
-				pollInterval: 1000 * 60 * 60 * 2
+				Figure: './src/lib/components/content/Figure.svelte'
 			},
 			compilerOptions: {
 				runes: true,
@@ -58,7 +55,11 @@ export default defineConfig({
 			},
 			extensions: ['.svelte', '.html']
 		}),
-		paraglideVitePlugin({ project: './project.inlang', outdir: './src/lib/paraglide' })
+		paraglideVitePlugin({
+			project: './project.inlang',
+			outdir: './src/lib/paraglide',
+			emitTsDeclarations: true
+		})
 	],
 	server: {
 		fs: { allow: ['..'] }

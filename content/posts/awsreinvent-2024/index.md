@@ -11,7 +11,6 @@ atUri: 'at://did:plc:hwoz3olcp7bjyvzxn6uxiuei/site.standard.document/3mv7km4r4jd
 ---
 
 <script>
-    import YouTube from "YouTube"
     import Figure from "Figure"
     import MandalayBay from "./mandalay-bay.jpg?enhanced"
     import LasVegasAirport from "./las-vegas-airport.jpg?enhanced"
@@ -164,7 +163,7 @@ But I did like what Garmen had to say in the end: "We invent so you can _re-inve
 
 I didn't go to the Venetian to watch this live, instead I watched this from the Content Hub at Mandalay Bay. [More on the Content Hub](#content-hub).
 
-<YouTube id="LY7m5LQliAo" />
+::YouTube(id="LY7m5LQliAo")
 
 After the talk, I metup with someone from the AWS team. Because the company I work uses AWS, we are known as AWS customers. AWS customers are assigned an account manager and this person I was meeting is the leader to our account manager.
 
@@ -220,7 +219,7 @@ A four string quartet are playing live as we are directed to our seats, and they
 
 The lights go dark, then a theatrical trailer begins to play.
 
-<YouTube id="aim5x73crbM" />
+::YouTube(id="aim5x73crbM")
 
 Aside from this dramatic appreciation, I found this talk highly motivational.
 

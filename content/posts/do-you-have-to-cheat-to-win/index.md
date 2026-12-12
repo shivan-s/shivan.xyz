@@ -10,11 +10,6 @@ cover:
 atUri: 'at://did:plc:hwoz3olcp7bjyvzxn6uxiuei/site.standard.document/3mv7kmfbtwq2p'
 ---
 
-<script>
-    import YouTube from "YouTube"
-    import BlockQuote from "BlockQuote"
-</script>
-
 Sworn under oath in his deposition, which took place on the 30th of November 2005, Lance Armstrong — then seven-time winner of the Tour de France — until the day before his Opray Winfrey interview in January 2013 fervently denied outright accusations of taking performance-enhancing drugs or blood doping. We, of course, learn the real truth after his interview with Winfrey, now stripped of all his numerous accolades.
 
 Cheating is bad. Not only does cheating represent breaking the rules, it's the division in reality and illusion. Depending on how you would look at it, Armstrong's downfall or noble truth-giving is one example of many where cheating paints a blurry picture. To become victor once in the Tour de France is an astonishing feat, to do it six more times represents immortality. To our eyes, it's a victory. Only, if you don't get caught. Unfortunately, the truth always reveals itself.
@@ -23,18 +18,15 @@ Impurity isn't only rife in sports. To ascend in life and business, playing the 
 
 Lance Armstrong's deposition hearing:
 
-<YouTube id="0sR8Qrj12gE" />
+::YouTube(id="0sR8Qrj12gE")
 
 ## The Fundamental Principles of Olympism
 
 Here is another sporting reference. Before the start of the Games, during the opening ceremony, an athlete of the host country gives the Olympic oath:
 
-<BlockQuote>
-    We promise to take part in these Olympic Games, respecting and abiding by the rules and in the spirit of fair play, inclusion and equality. Together we stand in solidarity and commit ourselves to sport without doping, without cheating, without any form of discrimination. We do this for the honour of our teams, in respect for the Fundamental Principles of Olympism, and to make the world a better place through sport.
-    {#snippet cite()}
-        <a href="https://www.olympics.com/ioc/faq/games-ceremonies-and-protocol/what-is-the-olympic-oath-and-when-was-it-created" target="_blank">Olympic Official Website</a>
-    {/snippet}
-</BlockQuote>
+:::BlockQuote[[Olympic Official Website](https://www.olympics.com/ioc/faq/games-ceremonies-and-protocol/what-is-the-olympic-oath-and-when-was-it-created)]
+We promise to take part in these Olympic Games, respecting and abiding by the rules and in the spirit of fair play, inclusion and equality. Together we stand in solidarity and commit ourselves to sport without doping, without cheating, without any form of discrimination. We do this for the honour of our teams, in respect for the Fundamental Principles of Olympism, and to make the world a better place through sport.
+:::
 
 "Without doping, without cheating". Following months and years, doping scandals fill our headlines. Canada's Ben Jonson and America's Marion Jones weren't the only ones to embellish their careers. There were and are more.
 

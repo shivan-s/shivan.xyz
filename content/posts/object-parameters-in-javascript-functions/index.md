@@ -10,11 +10,7 @@ cover:
 atUri: 'at://did:plc:hwoz3olcp7bjyvzxn6uxiuei/site.standard.document/3mv7km6aavx2h'
 ---
 
-<script>
-    import YouTube from "YouTube"
-</script>
-
-<YouTube id="Fx1x2gyPidE" />
+::YouTube(id="Fx1x2gyPidE")
 
 In the realm of javascript and typescript, it's my opinion that as your function takes on more parameters, consider passing an object rather than separate positional arguments. How many parameters is a matter of taste but I would like to think anything above 3.
 

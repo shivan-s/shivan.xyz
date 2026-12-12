@@ -11,9 +11,7 @@ atUri: 'at://did:plc:hwoz3olcp7bjyvzxn6uxiuei/site.standard.document/3mv7klxmrq3
 ---
 
 <script>
-	import YouTube from "YouTube"
 	import Figure from "Figure"
-	import BlockQuote from "BlockQuote"
     import Numbers from "./numbers.gif"
     import Terminal from "./cover.gif"
     import Scopes from "./scopes.png?enhanced"
@@ -21,7 +19,7 @@ atUri: 'at://did:plc:hwoz3olcp7bjyvzxn6uxiuei/site.standard.document/3mv7klxmrq3
     import Two from "./two.gif"
 </script>
 
-<YouTube id="ljOmHlWNkCU" />
+::YouTube(id="ljOmHlWNkCU")
 
 `console` logs and having a general intuition of what goes on in your application will only take you so far. There comes a stage where you need to have good observability of your application while in production. Logging is one of those tools that can help you along the way, especially structured logging.
 

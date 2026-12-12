@@ -8,7 +8,6 @@ atUri: 'at://did:plc:hwoz3olcp7bjyvzxn6uxiuei/site.standard.document/3mv7km4ekzq
 
 <script>
     import Figure from "Figure"
-    import YouTube from "YouTube"
     import Decay from "./decay.jpg?enhanced"
 </script>
 
@@ -245,7 +244,7 @@ Keeping your application up to date is important. Svelte 5 offers plenty of bene
 
 Going back to the start of this post, I found this talk at the recent Svelte Summit quite inspirational.
 
-<YouTube id="V-5nr6BhZPA" />
+::YouTube(id="V-5nr6BhZPA")
 
 A key takeaway from that video is that all problems usually stem from communication. It's likely everyone in the business wants the best for the product. Despite this shared goal, we all have different ideas on how to get there.
 

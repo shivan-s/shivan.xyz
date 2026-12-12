@@ -7,7 +7,6 @@ atUri: 'at://did:plc:hwoz3olcp7bjyvzxn6uxiuei/site.standard.document/3mv7klzv3lb
 ---
 
 <script>
-    import YouTube from "YouTube"
     import Figure from "Figure"
     import CheckBoxJs from "./checkbox-js.gif"
     import CheckBoxNoJs from "./checkbox-js.gif"
@@ -31,7 +30,7 @@ Important links:
 - [Presentation](https://progressive.shivan.xyz/slides)
 - [Demo App](https://progressive.shivan.xyz/)
 
-<YouTube id="uijDRRqM5Z8" />
+::YouTube(id="uijDRRqM5Z8")
 
 ## Disclaimer
 
@@ -45,13 +44,13 @@ Before diving in deeper, I want to acknowledge some talks and resources that ins
 
 Ricciuti's talk has much better examples of progressive enhancement.
 
-<YouTube id="Ji4Y5vo-gOg" />
+::YouTube(id="Ji4Y5vo-gOg")
 
 ### 2. [Rich Harris – North Star @ JSNation US 2024](https://www.youtube.com/watch?v=UegUi2fWBaU)
 
 This is a higher level video and provides the philosophy of why progressive enhancement is important (even though Harris doesn't say it directly).
 
-<YouTube id="UegUi2fWBaU" />
+::YouTube(id="UegUi2fWBaU")
 
 ### 3. [Svelte's Tenets](https://github.com/sveltejs/svelte/discussions/10085)
 

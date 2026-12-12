@@ -11,9 +11,7 @@ atUri: 'at://did:plc:hwoz3olcp7bjyvzxn6uxiuei/site.standard.document/3mv7klyugbt
 ---
 
 <script>
-	import YouTube from "YouTube"
 	import Figure from "Figure"
-	import BlockQuote from "BlockQuote"
 </script>
 
 I was at my local programmer meet-up. The topic was job titles of _Junior, Intermediate, and Senior_.

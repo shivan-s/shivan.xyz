@@ -11,7 +11,6 @@ atUri: 'at://did:plc:hwoz3olcp7bjyvzxn6uxiuei/site.standard.document/3mv7kmi2h2g
 ---
 
 <script>
-    import YouTube from "YouTube"
     import Figure from "Figure"
     import Kanban from "./kanban.png?enhanced"
     import Writing from "./writing.jpg?enhanced"
@@ -23,7 +22,7 @@ To become better at writing can be challenging. Questions you might ask yourself
 
 In this post, I will run you through the importance of writing, making it a habit, and some tools to keep you writing consistently.
 
-<YouTube id="pfkX1z0tma0" />
+::YouTube(id="pfkX1z0tma0")
 
 ## Why Write?
 

@@ -10,15 +10,11 @@ cover:
 atUri: 'at://did:plc:hwoz3olcp7bjyvzxn6uxiuei/site.standard.document/3mv7kmcdtwf27'
 ---
 
-<script>
-    import BlockQuote from "BlockQuote"
-</script>
-
 I made the following tweet:
 
-<BlockQuote>
-    asking for a friend, if you work as an optometrist and then spend every other waking hour writing code, going to the gym, reading productivity books, how do you find time to find a life partner and start a family?
-</BlockQuote>
+:::BlockQuote
+asking for a friend, if you work as an optometrist and then spend every other waking hour writing code, going to the gym, reading productivity books, how do you find time to find a life partner and start a family?
+:::
 
 I got a reply to this tweet that changed my perspective.
 

@@ -11,9 +11,7 @@ atUri: 'at://did:plc:hwoz3olcp7bjyvzxn6uxiuei/site.standard.document/3mv7klzii5n
 ---
 
 <script>
-	import YouTube from "YouTube"
 	import Figure from "Figure"
-	import BlockQuote from "BlockQuote"
 </script>
 
 The following I wrote as a newsletter and now I repost this as a blog. I can't remember when I wrote this...

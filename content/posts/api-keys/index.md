@@ -11,9 +11,7 @@ atUri: 'at://did:plc:hwoz3olcp7bjyvzxn6uxiuei/site.standard.document/3mv7km23xu6
 ---
 
 <script>
-    import YouTube from "YouTube"
     import Figure from "Figure"
-    import BlockQuote from "BlockQuote"
     import Keys from "./keys.png?enhanced"
     import Secret from "./secret.png?enhanced"
 </script>
@@ -28,7 +26,7 @@ I am excited to share with you what I have learned, which pales in comparison to
 
 Project code can be found [here](https://github.com/shivan-s/keys).
 
-<YouTube id="2gYTxaHh2x0" />
+::YouTube(id="2gYTxaHh2x0")
 
 ## The Problem Space
 
@@ -47,12 +45,9 @@ Perhaps, we are better not sharing the method in which we implement this. Maybe,
 
 It appears counterintuitive to display our plans, but this is in accordance with [Kerckhoff's Principle](https://en.wikipedia.org/wiki/Kerckhoffs's_principle).
 
-<BlockQuote>
-    A cryptosystem should be secure even if the attacker ... knows all details about the system, with the exception of the secret key. In particular the system should be secure when the attacker knows the encryption and decryption algorithms.
-    {#snippet cite()}
-        <a href="https://www.cryptography-textbook.com/"><em>Understanding Cryptopgrahy</em></a>
-    {/snippet}
-</BlockQuote>
+:::BlockQuote[_[Understaing Cryptography](https://www.cryptography-textbook.com/)_]
+A cryptosystem should be secure even if the attacker ... knows all details about the system, with the exception of the secret key. In particular the system should be secure when the attacker knows the encryption and decryption algorithms.
+:::
 
 ## The Plan
 

@@ -11,9 +11,7 @@ atUri: 'at://did:plc:hwoz3olcp7bjyvzxn6uxiuei/site.standard.document/3mv7kmhtt63
 ---
 
 <script>
-    import YouTube from "YouTube"
     import Figure from "Figure"
-    import BlockQuote from "BlockQuote"
     import OpeningVim from "./opening-vim.png?enhanced"
 </script>
 
@@ -25,7 +23,7 @@ That's where Vim and its keybindings can greatly improve your productivity as a 
 
 As a quick note: in the beginning, learning something takes time. There is a small cost to pay. Aren't we trying to save time? Yes, we are but you are paying a small upfront cost for what will pay you many dividends down the track later.
 
-<YouTube id="SQOSezoCl_U" />
+::YouTube(id="SQOSezoCl_U")
 
 ## Update in 2022
 
@@ -35,12 +33,9 @@ Update #2: I have switched again from VSCode to NeoVim.
 
 ## What is Vim?
 
-<BlockQuote>
-    Vim is a highly configurable text editor built to make creating and changing any kind of text very efficient.
-    {#snippet cite()}
-        From the <a href="https://www.vim.org/">Vim</a> webpage
-    {/snippet}
-</BlockQuote>
+:::BlockQuote[From the [Vim](https://www.vim.org/) homepage]
+Vim is a highly configurable text editor built to make creating and changing any kind of text very efficient.
+:::
 
 Vim (or Vi IMproved) is a stable and open-source text editor that runs on the terminal. It supports many different programming languages like Python and C++.
 

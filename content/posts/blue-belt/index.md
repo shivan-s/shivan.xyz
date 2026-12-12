@@ -12,7 +12,6 @@ atUri: 'at://did:plc:hwoz3olcp7bjyvzxn6uxiuei/site.standard.document/3mv7klyh2md
 
 <script>
 	import Figure from "Figure"
-	import BlockQuote from "BlockQuote"
 </script>
 
 After starting my [Brazilian Jiu Jitsu](https://en.wikipedia.org/wiki/Brazilian_jiu-jitsu) (BJJ) practice at the start of 2023, so more than 3 years ago, I got my first BJJ promotion -- the move from white belt to blue.

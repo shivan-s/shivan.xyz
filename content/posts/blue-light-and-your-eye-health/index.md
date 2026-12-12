@@ -11,7 +11,6 @@ atUri: 'at://did:plc:hwoz3olcp7bjyvzxn6uxiuei/site.standard.document/3mv7kmibcrr
 ---
 
 <script>
-    import YouTube from "YouTube"
     import Figure from "Figure"
     import BlueLight01 from "./Blue-Light-01.jpg?enhanced"
     import EyeCrossSection from "./Eye-Diagrams_The-Eye-plus-retina.png?enhanced"
@@ -38,7 +37,7 @@ _Make sure you make regular appointments with an eye care professional to ensure
 
 Below is a video that briefly explains this topic.
 
-<YouTube id="Ij-2s1ry4aI" />
+::YouTube(id="Ij-2s1ry4aI")
 
 ## The Science of Light and what makes Blue Light Blue
 

@@ -7,15 +7,12 @@ atUri: 'at://did:plc:hwoz3olcp7bjyvzxn6uxiuei/site.standard.document/3mv7klwltnd
 ---
 
 <script>
-	import YouTube from "YouTube"
 	import Figure from "Figure"
-	import BlockQuote from "BlockQuote"
-	import Highlight from "Highlight"
 </script>
 
-In JavaScript, `const` means you cannot reassign, but that doesn't mean the _const_ant is subject to mutation. Here is a [post about this unfortunate realisation as well as how it compares to other languages](/posts/mutability-js-ts-rust).
+In JavaScript, `const` means you cannot reassign, but that doesn't mean the |_const_|ant is subject to mutation. Here is a [post about this unfortunate realisation as well as how it compares to other languages](/posts/mutability-js-ts-rust).
 
-<YouTube id="UgS_f_XpDM4" />
+::YouTube(id="UgS_f_XpDM4")
 
 ```ts
 const obj = { a: 1 };
@@ -48,9 +45,9 @@ const obj = Object.freeze({ a: 1 });
 obj.a = 2; // ERROR
 ```
 
-<Highlight directive='info'>
-    We don't actually get an error when the assignment is run. But the value won't change. If you use <code>'use strict'</code>, then you will get <code>TypeError</code>s at runtime.
-</Highlight>
+:::note
+We don't actually get an error when the assignment is run. But the value won't change. If you use <code>'use strict'</code>, then you will get <code>TypeError</code>s at runtime.
+:::
 
 This is quite useful in defining constants in objects. The is that `Object.freeze` does not perform a deep freeze (so any nested arrays or objects are still mutable).
 

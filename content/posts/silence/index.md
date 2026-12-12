@@ -10,27 +10,21 @@ cover:
 atUri: 'at://did:plc:hwoz3olcp7bjyvzxn6uxiuei/site.standard.document/3mv7klzbr232u'
 ---
 
-<script>
-	import YouTube from "YouTube"
-	import Figure from "Figure"
-	import BlockQuote from "BlockQuote"
-</script>
-
 This post was written in a newsletter sometime ago. I'm not sure when I wrote this, but I am re-releasing it here. Enjoy!
 
 ---
 
-> _Mum_: “What’s the best weapon?”
+> _Mum_: What’s the best weapon?
 >
-> _Me_: “What’s that?”
+> _Me_: What’s that?
 >
-> _Mum_: “…”
+> _Mum_: ...
 >
-> _Me_: “Yes?”
+> _Me_: Yes?
 >
-> _Mum_: "…”
+> _Mum_: ...
 >
-> _Me_: “…”
+> _Me_: ...
 >
 > _Mum_: “Silence. Silence is the best weapon”.
 

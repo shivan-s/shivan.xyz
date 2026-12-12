@@ -7,13 +7,12 @@ atUri: 'at://did:plc:hwoz3olcp7bjyvzxn6uxiuei/site.standard.document/3mv7klweydb
 ---
 
 <script>
-	import YouTube from "YouTube"
     import ExampleDemo from "./ExampleDemo.svelte"
 </script>
 
 Did I mention how much I [like](./theming) [CSS](./logical)? Well, I'll say it again. I love CSS.
 
-<YouTube id="ESfElpwWJ2A" />
+::YouTube(id="ESfElpwWJ2A")
 
 I want to introduce the idea of CSS nesting, which I think is really cool. It helps because you can repeat yourself less.
 

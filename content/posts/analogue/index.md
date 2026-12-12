@@ -11,9 +11,7 @@ atUri: 'at://did:plc:hwoz3olcp7bjyvzxn6uxiuei/site.standard.document/3mv7klvxbut
 ---
 
 <script>
-	import YouTube from "YouTube"
 	import Figure from "Figure"
-	import BlockQuote from "BlockQuote"
     import FountainPen from "./fountain-pen.jpg?enhanced"
     import Ink from "./ink.jpg?enhanced"
     import Watch from "./watch.jpg?enhanced"

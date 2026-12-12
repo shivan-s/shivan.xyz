@@ -11,7 +11,6 @@ atUri: 'at://did:plc:hwoz3olcp7bjyvzxn6uxiuei/site.standard.document/3mv7kmgkxid
 ---
 
 <script>
-    import YouTube from "YouTube"
     import Figure from "Figure"
     import F from "./f.png?enhanced"
     import FBetter from "./f_better.png?enhanced"
@@ -27,7 +26,7 @@ Without wasting much time, this post provides a zero to hundred with Python... w
 
 Here is a video demonstration below:
 
-<YouTube id="txAbHRz4orA" />
+::YouTube(id="txAbHRz4orA")
 
 ## Printing and Variables
 

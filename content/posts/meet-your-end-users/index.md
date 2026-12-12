@@ -10,12 +10,6 @@ cover:
 atUri: 'at://did:plc:hwoz3olcp7bjyvzxn6uxiuei/site.standard.document/3mv7klynodq2p'
 ---
 
-<script>
-	import YouTube from "YouTube"
-	import Figure from "Figure"
-	import BlockQuote from "BlockQuote"
-</script>
-
 As I write this, my last optometry related conference was back in 2023 - so almost 3 years ago! As of a few weeks ago, I was fortunate enough to attend another optometry related conference related to contact lenses. This time it would be different. Instead of attending as an optometrist (I think we call attendees delegates), I attended as a part of the sponsor crew. Our company had a booth, which acts as an opportunity to promote the business. You can say I'm on the "other" side now.
 
 ## Why?

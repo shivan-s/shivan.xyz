@@ -3,18 +3,18 @@
 
 	interface Props {
 		children: Snippet;
-		cite?: Snippet;
+		label?: Snippet;
 	}
 
-	let { children, cite }: Props = $props();
+	let { children, label }: Props = $props();
 </script>
 
 <div>
 	<blockquote>
 		{@render children()}
 	</blockquote>
-	{#if cite !== undefined}
-		<cite>&mdash;{@render cite()}</cite>
+	{#if label !== undefined}
+		<cite>&mdash;{@render label()}</cite>
 	{/if}
 </div>
 

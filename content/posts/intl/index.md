@@ -7,15 +7,13 @@ atUri: 'at://did:plc:hwoz3olcp7bjyvzxn6uxiuei/site.standard.document/3mv7klxfszo
 ---
 
 <script>
-	import YouTube from "YouTube"
 	import Figure from "Figure"
-	import BlockQuote from "BlockQuote"
     import ExampleNumber from "./ExampleNumber.svelte"
     import ExampleList from "./ExampleList.svelte"
     import ExampleRange from "./ExampleRange.svelte"
 </script>
 
-<YouTube id="6mCRZHmndoo" />
+::YouTube(id="6mCRZHmndoo")
 
 I've displaying numbers like this:
 

@@ -37,12 +37,6 @@ audio:
   src
   caption: 
 ---
-
-<script>
-	import YouTube from "YouTube"
-	import Figure from "Figure"
-	import BlockQuote from "BlockQuote"
-</script>
 `;
 		const dirPath = path.join('content', 'posts', slug);
 		return { dirPath, content };
@@ -89,11 +83,6 @@ audio:
   caption: 
 ---
 
-<script>
-	import YouTube from "YouTube"
-	import Figure from "Figure"
-	import BlockQuote from "BlockQuote"
-</script>
 		`;
 		const dirPath = path.join('content', 'presentation', slug);
 		return { dirPath, content };

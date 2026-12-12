@@ -6,10 +6,6 @@ draft: false
 atUri: 'at://did:plc:hwoz3olcp7bjyvzxn6uxiuei/site.standard.document/3mv7kma3uvr26'
 ---
 
-<script>
-    import YouTube from "YouTube"
-</script>
-
 Python is a fantastic programming language for any beginner. However, a small pitfall is setting up a project and it's dependencies, which will eventually happen as you improve and get better.
 
 Remember, that a language stays the same to entice the beginners, but you as a developer will improve.
@@ -20,7 +16,7 @@ So, in this post, I want to provide a simple way of setting up Python for _exper
 
 Here is the [Github Project](https://github.com/shivan-s/python-setup) if you would like to have a look.
 
-<YouTube id="QEELoOVpKZY" />
+::YouTube(id="QEELoOVpKZY")
 
 ### Managing Python Version
 

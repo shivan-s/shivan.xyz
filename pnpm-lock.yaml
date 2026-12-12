@@ -206,6 +206,9 @@ importers:
       '@mdsvex/plugin-anchors':
         specifier: ^0.1.1
         version: 0.1.1(mdsvex@1.2.0(svelte@5.60.2(@typescript-eslint/types@8.75.0))(vite@8.4.2))
+      '@mdsvex/plugin-callouts':
+        specifier: ^0.1.1
+        version: 0.1.1(mdsvex@1.2.0(svelte@5.60.2(@typescript-eslint/types@8.75.0))(vite@8.4.2))(svelte@5.60.2(@typescript-eslint/types@8.75.0))
       '@mdsvex/plugin-code-blocks':
         specifier: ^0.1.1
         version: 0.1.1(mdsvex@1.2.0(svelte@5.60.2(@typescript-eslint/types@8.75.0))(vite@8.4.2))(svelte@5.60.2(@typescript-eslint/types@8.75.0))
@@ -1190,6 +1193,12 @@ packages:
     resolution: {integrity: sha512-uu2EnxVAnrl1aVHkHeUN5hhfx+F6KMa+zWKO25BTZpwZsbJuvlk/tejNG9EN65baOuUd7OUN5J9Iuz892uXqvg==}
     peerDependencies:
       mdsvex: ^1.0.0-next.2
+
+  '@mdsvex/plugin-callouts@0.1.1':
+    resolution: {integrity: sha512-45I+lfxWxNTuRPqci21fGL5NW5A0ac7MoiTq1Wjx99KH8MYhBRwUAuGIpa2Oq51+FvN1QI8nHHLErKoyS32V3w==}
+    peerDependencies:
+      mdsvex: ^1.0.0-next.2
+      svelte: ^5.0.0
 
   '@mdsvex/plugin-code-blocks@0.1.1':
     resolution: {integrity: sha512-tmTy0qG2DBuHIqlSbqs62E8qgyK/E6rsNP/SDZnWuHnArcIw2H3O8BUlnCf5R3+bXw8c+oZMJCUki63Whx1qOw==}
@@ -4243,6 +4252,11 @@ snapshots:
   '@mdsvex/plugin-anchors@0.1.1(mdsvex@1.2.0(svelte@5.60.2(@typescript-eslint/types@8.75.0))(vite@8.4.2))':
     dependencies:
       mdsvex: 1.2.0(svelte@5.60.2(@typescript-eslint/types@8.75.0))(vite@8.4.2)
+
+  '@mdsvex/plugin-callouts@0.1.1(mdsvex@1.2.0(svelte@5.60.2(@typescript-eslint/types@8.75.0))(vite@8.4.2))(svelte@5.60.2(@typescript-eslint/types@8.75.0))':
+    dependencies:
+      mdsvex: 1.2.0(svelte@5.60.2(@typescript-eslint/types@8.75.0))(vite@8.4.2)
+      svelte: 5.60.2(@typescript-eslint/types@8.75.0)
 
   '@mdsvex/plugin-code-blocks@0.1.1(mdsvex@1.2.0(svelte@5.60.2(@typescript-eslint/types@8.75.0))(vite@8.4.2))(svelte@5.60.2(@typescript-eslint/types@8.75.0))':
     dependencies:

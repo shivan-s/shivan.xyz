@@ -11,16 +11,14 @@ atUri: 'at://did:plc:hwoz3olcp7bjyvzxn6uxiuei/site.standard.document/3mv7klwskhp
 ---
 
 <script>
-	import YouTube from "YouTube"
 	import Figure from "Figure"
-	import BlockQuote from "BlockQuote"
 	import ExamplePadding from "./ExamplePadding.svelte"
 	import ExampleOrientation from "./ExampleOrientation.svelte"
 </script>
 
 [Once again](/posts/theming), I love CSS. I'm not great at it, but it's a skill I want to improve. One aspect I want to talk about in this post in CSS logical properties.
 
-<YouTube id="PcOqrIs8bFs" />
+::YouTube(id="PcOqrIs8bFs")
 
 ## Why?
 
@@ -28,27 +26,13 @@ Doesn't `left`, `right`, `bottom` and `top` work? It's intuitive. If I want to a
 
 This would work if you application is always in the same orientation. That may not be the case if your application is for example in a language that doesn't use go from left to right, like my native language, English.
 
-<BlockQuote>
-<ul>
-    <li>
-        English and Portuguese are written from left to right with new lines added below the previous ones.
-    </li>
-    <li>
-        Hebrew and Arabic are right-to-left languages with new lines again being added below the previous ones.
-    </li>
-    <li>
-        In some writing modes, the text lines are vertical, written from top to bottom. Chinese, Vietnamese, Korean, and Japanese are traditionally written vertically, from top to bottom, with each new vertical line added to the left of the previous one.
-    </li>
-    <li>
-        Traditional Mongolian is also a top-to-bottom language, but new lines are to the right of previous ones.
-    </li>
-</ul>
-{#snippet cite()}
-    <a href=https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Logical_properties_and_values target="_blank">
-        MDN Guides on Logical Properties
-    </a>
-{/snippet}
-</BlockQuote>
+:::BlockQuote[[MDN Guides on Logical Properties](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Logical_properties_and_values)]
+
+- English and Portuguese are written from left to right with new lines added below the previous ones.
+- Hebrew and Arabic are right-to-left languages with new lines again being added below the previous ones.
+- In some writing modes, the text lines are vertical, written from top to bottom. Chinese, Vietnamese, Korean, and Japanese are traditionally written vertically, from top to bottom, with each new vertical line added to the left of the previous one.
+- Traditional Mongolian is also a top-to-bottom language, but new lines are to the right of previous ones.
+  :::
 
 Even if you application is only in one orientation, I still think its a good idea to learn about CSS Logical properties as a replacement of the old way to refer to relative position. It's good to build this into habit early.
 

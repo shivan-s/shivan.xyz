@@ -10,10 +10,6 @@ cover:
 atUri: 'at://did:plc:hwoz3olcp7bjyvzxn6uxiuei/site.standard.document/3mv7kmajezq2p'
 ---
 
-<script>
-    import YouTube from "YouTube"
-</script>
-
 Special characters may not act in the way you intend in the context of environment variables.
 
 Here is an example of gotcha we had to experience.
@@ -24,7 +20,7 @@ The random passwords were stored in a `.env` file.
 
 Here is a [video showing](https://youtu.be/ySSnZ2YCzjQ) a play around with this project.
 
-<YouTube id="ySSnZ2YCzjQ" />
+::YouTube(id="ySSnZ2YCzjQ")
 
 [Here is the link to the project on GitHub.](https://github.com/shivan-s/env-problems)
 

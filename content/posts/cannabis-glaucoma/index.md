@@ -11,7 +11,6 @@ atUri: 'at://did:plc:hwoz3olcp7bjyvzxn6uxiuei/site.standard.document/3mv7kmh7j3j
 ---
 
 <script>
-    import YouTube from "YouTube"
     import Figure from "Figure"
     import Prescribers from "./australian-optometry-prescribers.jpg?enhanced"
 </script>
@@ -20,11 +19,11 @@ When you have colourful friends, an occupation like mine, combined with a late n
 
 Below is a video that summaries the topic:
 
-<YouTube id="ftVZ-pO17d0" />
+::YouTube(id="ftVZ-pO17d0")
 
 Cannabis is one of the most controversial plants in human history. It is cultivated, dealt, and consumed, sometimes illegally (Ashton, 2001). There is a strong debate for cannabis’s medical usage, as well as potential harm (Clark et al., 2011).
 
-Thanks to my friends’ intrigue, I’ve been deeply researching this topic. Answering their curiosity and my own, we will dive deep into Cannabis and glaucoma. We will also look at:
+Thanks to my friends' intrigue, I’ve been deeply researching this topic. Answering their curiosity and my own, we will dive deep into Cannabis and glaucoma. We will also look at:
 
 - a brief overview of Cannabis
 - the current legal status of prescribing optometrists,

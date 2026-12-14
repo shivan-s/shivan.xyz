@@ -10,10 +10,6 @@ cover:
 atUri: 'at://did:plc:hwoz3olcp7bjyvzxn6uxiuei/site.standard.document/3mv7kmacs7l2u'
 ---
 
-<script>
-    import YouTube from "YouTube"
-</script>
-
 The best way I think to getting better at programming is by sharing personal projects. GitHub is an excellent way to share source code and `git` is an excellent tool to make sharing code easier.
 
 What is `git`?
@@ -26,7 +22,7 @@ This is a place for code to live in order to be shared and worked on collaborati
 
 Remember, the key to getting better at any tools, like git, is to use it. I ope this will get you started on your journey.
 
-<YouTube id="9raYPDvhkt0" />
+::YouTube(id="9raYPDvhkt0")
 
 ### Requirements
 

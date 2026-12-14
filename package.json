@@ -40,6 +40,7 @@
 		"@inlang/paraglide-js-svelte": "^1.0.6",
 		"@lucide/svelte": "^1.90.0",
 		"@mdsvex/plugin-anchors": "^0.1.1",
+		"@mdsvex/plugin-callouts": "^0.1.1",
 		"@mdsvex/plugin-code-blocks": "^0.1.1",
 		"@mdsvex/plugin-external-links": "^0.1.1",
 		"@mdsvex/plugin-link-check": "^0.1.1",

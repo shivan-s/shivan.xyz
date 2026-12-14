@@ -5,10 +5,6 @@ summary: summary
 draft: true
 ---
 
-<script>
-    import YouTube from "YouTube"
-</script>
-
 One of Apple Machitosh's most iconic advertisements, "Why 1984 won't be like _1984_" hinges on the Orwellian motif of surveilance and authoritarianism but promises disruption against the cultural normality of the time, which was technology only belonged to big old boring businesses.
 
 Fast forward to present day, their products are the pinnable of design and innovation. We cannot argue how influential Apple as a company has become from personal computing all the way to the smartphone and beyond.
@@ -53,7 +49,7 @@ Humour works well because it gets people to like you, trust you and differentiat
 
 Here is one of the advertisements:
 
-<YouTube id="DV2qiOeUT9E" />
+::YouTube(id="DV2qiOeUT9E")
 
 And it didn't stop there, using the same comical framework, sleuth of advertisements followed, furthering cementing the company in the mind of consumers. Correlating with that, was Specsavers's expansion and popularity.
 

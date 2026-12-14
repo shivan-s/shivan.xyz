@@ -10,10 +10,6 @@ cover:
 atUri: 'at://did:plc:hwoz3olcp7bjyvzxn6uxiuei/site.standard.document/3mv7km5syrf24'
 ---
 
-<script>
-    import YouTube from "YouTube"
-</script>
-
 ## An Update
 
 I write this on 6th April 2026. I have provided some light updates to this article. I also want to add that I haven't had a drop of alcohol still.

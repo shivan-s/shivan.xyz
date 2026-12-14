@@ -7,9 +7,7 @@ atUri: 'at://did:plc:hwoz3olcp7bjyvzxn6uxiuei/site.standard.document/3mv7klz35ya
 ---
 
 <script>
-	import YouTube from "YouTube"
 	import Figure from "Figure"
-	import BlockQuote from "BlockQuote"
 </script>
 
 This was written as a newsletter sometimes ago. I've turned this into a blog post and made a few edit.

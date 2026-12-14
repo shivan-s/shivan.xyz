@@ -6,10 +6,6 @@ draft: false
 atUri: 'at://did:plc:hwoz3olcp7bjyvzxn6uxiuei/site.standard.document/3mv7kmgyrt62d'
 ---
 
-<script>
-    import YouTube from "YouTube"
-</script>
-
 [Pytest is a python package](https://docs.pytest.org) where we write automated tests for our coded project. The reason we write tests for our code is to ensure the code runs the way we want. Writing automated tests can also make the process of testing our code easier, faster and more consistent.
 
 We can develop tests first, in the case of test-driven development, and then build our code while using these automated tests to ensure we are heading in the correct direction.
@@ -22,7 +18,7 @@ Most modern packages come with automated testing code, so it is a great way to m
 
 Here is a video I also made as quick demonstration:
 
-<YouTube id="FNCVFNDVCCI" />
+::YouTube(id=FNCVFNDVCCI)
 
 ## Installation
 

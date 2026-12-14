@@ -6,10 +6,6 @@ draft: false
 atUri: 'at://did:plc:hwoz3olcp7bjyvzxn6uxiuei/site.standard.document/3mv7km2cnq62d'
 ---
 
-<script>
-    import YouTube from "YouTube"
-</script>
-
 There is still lots left on the table that I wish I had accomplished this year:
 
 1. I wish I made more personal projects that weren't just web projects
@@ -75,7 +71,7 @@ My entry into this career has been a blessing. In realising my luck, I've made t
 
 Speaking of curiosity, please watch this talk by [Dr Werner Vogels about the _Renaissance Developer_ and staying curious](https://www.allthingsdistributed.com/2025/11/tech-predictions-for-2026-and-beyond).
 
-<YouTube id="3Y1G9najGiI" />
+::YouTube(id="3Y1G9najGiI")
 
 I've supplemented by top-down learning approach (one where I had no idea how the lower level implementation work such as memory management in C) with going deep.
 

@@ -10,10 +10,6 @@ cover:
 atUri: 'at://did:plc:hwoz3olcp7bjyvzxn6uxiuei/site.standard.document/3mv7kmavppr2j'
 ---
 
-<script>
-    import YouTube from "YouTube"
-</script>
-
 Recently, I was put into a situation where I had to make some changes to a shared staging database. Fortunately, this database wasn't used in production by end users, but the idea that I could make changes that could potentially block a collegue's workflow was a looming fear.
 
 In the past, I've had the luxury of working with object relational mapper (ORMs) or SQL builders. Writing pure SQL isn't something I am confident with.
@@ -40,7 +36,7 @@ These projects are used in this mini-project that I have created.
 
 Here is a [video showing](https://youtu.be/J6YMA63oVFk) a play around with this project.
 
-<YouTube id="J6YMA63oVFk" />
+::YouTube(id="J6YMA63oVFk")
 
 ### Conclusion
 

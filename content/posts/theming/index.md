@@ -11,9 +11,7 @@ atUri: 'at://did:plc:hwoz3olcp7bjyvzxn6uxiuei/site.standard.document/3mv7klwzbju
 ---
 
 <script>
-	import YouTube from "YouTube"
 	import Figure from "Figure"
-	import BlockQuote from "BlockQuote"
     import ExampleRGB from "./ExampleRGB.svelte"
     import ExampleHSL from "./ExampleHSL.svelte"
     import Example2HSL from "./Example2HSL.svelte"
@@ -22,7 +20,7 @@ atUri: 'at://did:plc:hwoz3olcp7bjyvzxn6uxiuei/site.standard.document/3mv7klwzbju
     import ExampleLightDark from "./ExampleLightDark.svelte"
 </script>
 
-<YouTube id="dSOTxru1uVE" />
+::YouTube(id="dSOTxru1uVE")
 
 I'm not brilliant at it, but I love CSS. And in this specific post, I want to highlight CSS's features that make creating colours and applying themes easier.
 
@@ -220,9 +218,9 @@ Theming is important and the use of CSS provides consistency. CSS is built with 
 
 Finally, this post is really an assembly to the following resource, so please check them out. Thanks for reading and I hope this helps you out.
 
-<YouTube id="nhbYveaV0pk" />
+::YouTube(id="nhbYveaV0pk")
 
-<YouTube id="zFFuV_vXNhY" />
+::YouTube(id="zFFuV_vXNhY")
 
 - [OKLCH in CSS: why we moved from RGB and HSL - Evil Martians](https://evilmartians.com/chronicles/oklch-in-css-why-quit-rgb-hsl)
 - [MDN Docs on `oklch`](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/color_value/oklch)

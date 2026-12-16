@@ -59,7 +59,7 @@
 		"@types/node": "^26.6.12",
 		"@vitejs/devtools": "^0.9.2",
 		"date-fns": "^4.4.0",
-		"eslint": "^10.16.0",
+		"eslint": "^10.17.0",
 		"eslint-config-prettier": "^10.2.0",
 		"eslint-plugin-storybook": "^11.0.4",
 		"eslint-plugin-svelte": "^3.24.1",

@@ -9,7 +9,7 @@
 	"devEngines": {
 		"packageManager": {
 			"name": "pnpm",
-			"version": "^12.29.0",
+			"version": "^12.30.1",
 			"onFail": "download"
 		}
 	},
@@ -53,6 +53,7 @@
 		"@sveltejs/adapter-static": "^4.0.1",
 		"@sveltejs/enhanced-img": "^1.0.1",
 		"@sveltejs/kit": "^3.5.3",
+		"@sveltejs/ts-content-mapper": "^0.2.0",
 		"@sveltejs/vite-devtools-svelte": "^0.11.1",
 		"@sveltejs/vite-plugin-svelte": "^7.3.3",
 		"@twinkleplop/theme-catppuccin": "^0.1.7",
@@ -79,7 +80,7 @@
 		"stylelint-config-standard": "^41.1.0",
 		"svelte": "^5.61.0",
 		"svelte-check": "^4.8.0",
-		"typescript": "^6.0.3",
+		"typescript": "^7.1.0",
 		"typescript-eslint": "^8.75.0",
 		"vite": "^8.4.3",
 		"zod": "^4.6.7"

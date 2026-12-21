@@ -1,9 +1,9 @@
 import { fetchAllPresentations, fetchPresentation } from '#lib/presentations.ts';
-import type { PageLoad } from './$types';
+import type { PageLoad, EntryGenerator } from './$types';
 import { error } from '@sveltejs/kit';
 
 /** Required for prerendering presentation without an index file */
-export const entries = () => {
+export const entries: EntryGenerator = () => {
 	const presentations = fetchAllPresentations();
 	return presentations.map(({ slug }) => ({ slug }));
 };

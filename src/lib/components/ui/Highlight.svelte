@@ -11,9 +11,7 @@
 </script>
 
 <section
-	class:info={directive === 'info'}
-	class:warn={directive === 'warn'}
-	class:danger={directive === 'danger'}
+	class={{ info: directive === 'info', warn: directive === 'warn', danger: directive === 'danger' }}
 	role="alert"
 >
 	<header>

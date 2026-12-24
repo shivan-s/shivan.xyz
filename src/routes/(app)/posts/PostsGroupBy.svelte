@@ -12,11 +12,11 @@
 </script>
 
 {#snippet post(post: NonNullable<PostsGroupByYear[number]>[number])}
-	{@const middot = '\u0020\u00B7\u0020'}
-	{@const {
+	{const middot = $derived('\u0020\u00B7\u0020')}
+	{const {
 		slug,
 		metadata: { title, date, summary, minutes, draft }
-	} = post}
+	} = $derived(post)}
 	<li>
 		<a
 			title="{title}{middot}{minutes}{middot}{summary}"

@@ -105,7 +105,7 @@
 		{#if results}
 			{#each results as { isFinal, ...result }, i (i)}
 				{#each result as { transcript, confidence }, j (j)}
-					<p class:loading={!isFinal}>
+					<p class={{ loading: !isFinal }}>
 						<strong>{i}</strong>:&nbsp;{transcript}<br />
 						{#if isFinal}
 							<small>Confidence: {Math.round(confidence * 100)}%</small>

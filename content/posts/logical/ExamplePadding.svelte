@@ -55,8 +55,10 @@
 		{#key [writingMode, dir, padding]}
 			<output in:fade={{ easing: sineInOut }} for={formId} {dir} style:--wm={writingMode}>
 				<cite
-					class:padding-right={padding === 'padding-right'}
-					class:padding-inline-end={padding === 'padding-inline-end'}
+					class={{
+						'padding-right': padding === 'padding-right',
+						'padding-inline-end': padding === 'padding-inline-end'
+					}}
 					title="Iago in 'Othello' by William Shapespeare (Act I, Scene I)"
 				>
 					Iago

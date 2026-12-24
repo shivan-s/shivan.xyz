@@ -11,7 +11,7 @@
 </script>
 
 <svelte:boundary>
-	<section class:scrollable {...restProps}>
+	<section class={{ ...{ class: restProps.class, scrollable } }} {...restProps}>
 		{#if !browser}
 			<Highlight directive="danger">
 				The following interactive example may not work without Javascript. If you have enabled

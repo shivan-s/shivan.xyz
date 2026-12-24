@@ -32,11 +32,11 @@
 			</a>
 		</small>
 		{#if data.meta.cover}
-			{@const { image: src, caption, alt } = data.meta.cover}
+			{const { image: src, caption, alt } = $derived(data.meta.cover)}
 			<Figure {src} {caption} {alt} />
 		{/if}
 		{#if data.meta.audio}
-			{@const { src, caption } = data.meta.audio}
+			{const { src, caption } = $derived(data.meta.audio)}
 			<figure>
 				<audio controls {src}></audio>
 				<figcaption>

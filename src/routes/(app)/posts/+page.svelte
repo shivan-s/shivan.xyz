@@ -119,7 +119,7 @@
 		</p>
 		<ol in:fade={{ easing: sineInOut, delay: 250 }} out:fade={{ easing: sineInOut, duration: 250 }}>
 			{#each filteredPosts as { slug, summary, title, date, draft } (slug)}
-				{@const middot = '\u0020\u00B7\u0020'}
+				{const middot = $derived('\u0020\u00B7\u0020')}
 				<li
 					in:blur={{ easing: sineIn, delay: 250 }}
 					out:blur={{ easing: sineOut, duration: 200 }}

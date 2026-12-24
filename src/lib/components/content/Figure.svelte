@@ -26,7 +26,7 @@ TODO: rename this to Image
 		popovertarget={popoverId}
 		aria-label={alt}
 		popovertargetaction="show"
-		class:auto-dimensions={autoDimensions}
+		class={{ 'auto-dimensions': autoDimensions }}
 	>
 		<enhanced:img {src} {alt} {title} loading="lazy" />
 		<small>{caption}</small>
